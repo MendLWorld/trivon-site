@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trivon: Your people. Their AI. One connected business.</title>
+<meta name="description" content="Operations people sharing what works. We connect the email, files and software you already use, so your people stay in charge and the AI does the digging, drafting and chasing. Free tools included.">
+<meta property="og:title" content="Trivon: Your people. Their AI. One connected business.">
+<meta property="og:description" content="Operations people sharing what works. Free tools, and hands-on help when you want it.">
+<meta property="og:url" content="https://www.trivon.ai/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FAF7F2'/%3E%3Ccircle cx='32' cy='35' r='16' fill='none' stroke='%232F6F6A' stroke-width='5'/%3E%3Cpath d='M13 14h38M32 14v38' stroke='%231E2A38' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF7F2;--card:#FFFFFF;--soft:#F3EFE7;--ink:#1E2A38;--muted:#5A6472;--teal:#2F6F6A;--teal-d:#245854;--gold:#B07D2B;--line:#E6E0D5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Source Sans 3',system-ui,-apple-system,Segoe UI,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+h1,h2,h3{font-family:'Libre Baskerville',Georgia,serif;margin:0;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+h4{margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:84px 0;border-top:1px solid var(--line);scroll-margin-top:72px}
+.eyebrow{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:"";width:22px;height:2px;background:var(--gold)}
+h2{font-size:clamp(28px,3.8vw,42px);line-height:1.18;max-width:820px}
+.lede{color:var(--muted);font-size:19px;max-width:740px;margin:16px 0 0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;position:relative}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.logo span{font-family:'Libre Baskerville',serif;font-weight:700;font-size:21px;letter-spacing:.12em}
+.navlinks{display:flex;gap:24px;align-items:center}
+.navlinks a{color:var(--muted);text-decoration:none;font-size:16px;font-weight:600}
+.navlinks a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--teal);color:#fff;font-weight:700;text-decoration:none;border:0;border-radius:10px;padding:13px 22px;font-size:17px;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--teal-d);color:#fff}
+.navlinks a.btn{color:#fff}
+.btn.small{padding:9px 16px;font-size:15px}
+.btn.ghost{background:transparent;color:var(--teal);border:2px solid var(--teal);padding:11px 20px}
+.btn.ghost:hover{background:var(--teal);color:#fff}
+.menubtn{display:none;font:inherit;font-size:15px;font-weight:600;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;cursor:pointer}
+.menu{position:absolute;right:24px;top:62px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px;display:none;min-width:220px;box-shadow:0 16px 36px rgba(30,42,56,.12)}
+.menu a{display:block;padding:10px 14px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:16px}
+.menu a:hover{background:var(--soft)}
+.menu.open{display:block}
+@media (max-width:1000px){.navlinks a.sec{display:none}.menubtn{display:inline-block}}
+@media (max-width:520px){.navlinks{gap:8px}.navlinks a.btn.small{padding:8px 11px;font-size:14px}.logo span{font-size:18px;letter-spacing:.08em}.navlinks .long{display:none}}
+
+/* hero */
+.hero{padding:84px 0 76px;border-top:0}
+.hero h1{font-size:clamp(36px,5.6vw,64px);line-height:1.12;max-width:900px}
+.hero h1 .accent{color:var(--teal)}
+.hero p.body{color:var(--muted);font-size:20px;max-width:700px;margin:22px 0 0}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.freebar{margin-top:26px;display:inline-flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:10px 16px;font-size:16px;text-decoration:none;color:var(--ink)}
+.freebar b{color:var(--teal);white-space:nowrap}
+@media (max-width:560px){.freebar{display:block}.freebar b{display:block}}
+.freebar:hover{border-color:var(--teal);color:var(--ink)}
+.hooks{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.hook{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.hook h3{font-size:18px;line-height:1.3}
+.hook p{margin:8px 0 0;color:var(--muted);font-size:16px}
+@media (max-width:980px){.hooks{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.hooks{grid-template-columns:1fr}}
+
+/* sample dashboards */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px}
+.tabs button{font:inherit;font-size:15px;font-weight:600;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 18px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.dash{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;font-size:14px}
+.dash .dhead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline;margin-bottom:8px}
+.dash .dhead b{font-size:18px}.dash .dhead span{color:var(--muted);font-size:13px}
+.dash .sample{display:inline-block;background:#F6EBD6;color:#6E4D16;font-size:12px;font-weight:700;border-radius:6px;padding:3px 8px}
+.dash .cap{margin:2px 0 14px;color:var(--muted);font-size:15px}
+.dash .nojs{margin:0;padding-left:20px;font-size:16px;line-height:1.6}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:12px}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kpi .l{font-size:12.5px;color:var(--muted)}.kpi .v{font-size:24px;font-weight:700;margin-top:2px}.kpi .s{font-size:12.5px;color:var(--muted)}
+.kpi .s.bad{color:#A33A2B}.kpi .s.good{color:#1E6B45}
+.dgrid{display:grid;grid-template-columns:1.25fr 1fr;gap:12px}
+.dcard{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px;min-width:0}
+.dcard h4{margin:0 0 8px;font-size:14px}
+.dcard table{width:100%;border-collapse:collapse;font-size:13px}.dcard th{text-align:left;color:var(--muted);font-weight:600;font-size:12px;padding:4px 6px;border-bottom:1px solid var(--line)}
+.dcard td{padding:6px;border-bottom:1px solid #EFE9DE}.dcard td.n,.dcard th.n{text-align:right;font-variant-numeric:tabular-nums}
+.flag{font-size:12px;font-weight:700}.flag.r{color:#A33A2B}.flag.a{color:#7A5514}.flag.g{color:#1E6B45}
+.bars{display:grid;gap:7px}.brow{display:grid;grid-template-columns:130px 1fr 72px;gap:8px;align-items:center;font-size:13px}
+.brow .t{height:12px;background:#ECE6DA;border-radius:4px;overflow:hidden}.brow .t i{display:block;height:100%;background:var(--teal);border-radius:0 4px 4px 0}
+.brow .v{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.acts{display:grid;gap:8px;margin-top:12px}
+.act{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:10px 12px;font-size:14px}
+.act button{font:inherit;font-size:13px;font-weight:700;background:var(--ink);color:#fff;border:0;border-radius:8px;padding:7px 12px;cursor:pointer;white-space:nowrap}
+.act button.done{background:#1E6B45}
+@media (max-width:860px){.kpis{grid-template-columns:repeat(2,1fr)}.dgrid{grid-template-columns:1fr}.brow{grid-template-columns:100px 1fr 64px}}
+
+/* rules */
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.rule{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:14px;padding:22px}
+.rule h3{font-size:20px}.rule p{margin:8px 0 0;color:var(--muted);font-size:16px}
+.onemore{margin-top:22px;max-width:760px;font-size:18px;color:var(--ink);border-left:3px solid var(--gold);padding-left:16px}
+@media (max-width:820px){.rules{grid-template-columns:1fr}}
+
+/* team table */
+.ba{width:100%;border-collapse:separate;border-spacing:0;margin-top:30px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:16px}
+.ba th,.ba td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+.ba th{background:var(--soft);font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.ba tr:last-child td{border-bottom:0}
+.ba td:first-child{font-weight:700;width:24%}
+.ba td:nth-child(2){color:var(--muted)}
+@media (max-width:700px){.ba thead{display:none}.ba,.ba tbody,.ba tr,.ba td{display:block;width:100%!important}.ba tr{border-bottom:1px solid var(--line);padding:10px 0}.ba td{border:0;padding:4px 16px}.ba td:nth-child(2):before{content:"Before: ";font-weight:700;color:var(--ink)}.ba td:nth-child(3):before{content:"After: ";font-weight:700}}
+.solo{margin-top:34px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:24px 26px}
+.solo h3{font-size:22px}.solo p{margin:10px 0 0;color:var(--muted);max-width:820px}
+h3.faqh{font-size:24px;margin-top:44px}
+.faq{margin-top:16px;display:grid;gap:10px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.faq summary{cursor:pointer;font-weight:700;font-size:17px;list-style-position:outside}
+.faq p{margin:8px 0 0;color:var(--muted);font-size:17px}
+
+/* ideas */
+.group{margin-top:34px}
+.group h3{font-size:20px;color:var(--teal);font-family:'Source Sans 3',sans-serif;letter-spacing:.02em}
+.ideas{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:14px}
+.idea{position:relative;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;text-align:left;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 20px 46px;cursor:pointer;transition:border-color .15s, box-shadow .15s}
+.idea:hover{border-color:var(--teal)}
+.idea b{display:block;font-family:'Libre Baskerville',serif;font-size:17px;line-height:1.3}
+.idea span.t{display:block;margin-top:8px;color:var(--muted);font-size:15.5px;line-height:1.5}
+.idea .pick{position:absolute;left:20px;bottom:14px;font-size:14px;font-weight:700;color:var(--teal)}
+.idea[aria-pressed="true"]{border:2px solid var(--teal);box-shadow:0 0 0 3px rgba(47,111,106,.12);padding:19px 19px 45px}
+.idea[aria-pressed="true"] .pick{color:#fff;background:var(--teal);border-radius:6px;padding:2px 8px;left:19px}
+.other{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.other label{display:block;font-weight:700;font-family:'Libre Baskerville',serif;font-size:17px}
+.other p{margin:4px 0 10px;color:var(--muted);font-size:15.5px}
+@media (max-width:1000px){.ideas{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.ideas{grid-template-columns:1fr}}
+.pickbar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--ink);color:#fff;transform:translateY(110%);transition:transform .2s}
+.pickbar.show{transform:none}
+.pickbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:64px}
+.pickbar .btn{background:#fff;color:var(--ink)}.pickbar .btn:hover{background:var(--soft);color:var(--ink)}
+.pickbar button.clear{font:inherit;background:none;border:0;color:#D5DBE2;text-decoration:underline;cursor:pointer;font-size:15px}
+.sendrow{margin-top:20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.sendrow small{color:var(--muted);font-size:15px}
+
+/* free tools */
+.tool{margin-top:30px;display:grid;grid-template-columns:1.2fr 1fr;gap:26px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
+.tool .badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#6E4D16;background:#F6EBD6;border-radius:6px;padding:3px 9px}
+.tool h3{font-size:24px;margin-top:10px}
+.tool p{color:var(--muted);margin:10px 0 0}
+.tool .links{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.tool .warn{font-size:15px;margin-top:16px}
+.sheetmock{border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:13px;background:var(--bg);align-self:start}
+.sheetmock table{width:100%;border-collapse:collapse}
+.sheetmock th{background:var(--soft);text-align:left;padding:7px 8px;font-size:12px;color:var(--muted)}
+.sheetmock td{padding:7px 8px;border-top:1px solid var(--line)}
+.sheetmock td.due{color:#A33A2B;font-weight:700}
+@media (max-width:860px){.tool{grid-template-columns:1fr}}
+
+/* how */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:34px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;counter-increment:s}
+.step:before{content:counter(s);display:inline-flex;width:32px;height:32px;border-radius:50%;background:var(--teal);color:#fff;font-weight:700;align-items:center;justify-content:center;margin-bottom:12px}
+.step h3{font-size:18px}.step p{margin:8px 0 0;color:var(--muted);font-size:15.5px}
+@media (max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.panel h3{font-size:22px}.panel p,.panel li{color:var(--muted);font-size:17px}
+.panel ul{padding-left:20px;margin:12px 0 0}
+.price{font-family:'Libre Baskerville',serif;font-size:44px;font-weight:700;color:var(--teal);line-height:1;margin:14px 0 8px}
+.works{margin-top:30px;font-size:18px;max-width:820px}
+@media (max-width:820px){.split{grid-template-columns:1fr}}
+
+/* examples */
+.studies{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:34px}
+.study{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 26px}
+.study .kind{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+.study h3{font-size:20px;margin-top:6px}
+.study .note{margin:6px 0 0;color:var(--muted);font-size:15px;font-style:italic}
+.study dl{margin:12px 0 0;display:grid;gap:8px}.study dt{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.study dd{margin:2px 0 0;color:var(--muted);font-size:16px}
+.study .src{margin-top:12px;font-size:14px;color:var(--muted)}.study .src a{color:var(--muted)}
+@media (max-width:860px){.studies{grid-template-columns:1fr}}
+
+/* industries */
+.inds{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:30px;align-items:start}
+.inds details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.inds summary{cursor:pointer;font-weight:700;font-size:17px}
+.inds q{display:block;margin:10px 0 0;color:var(--ink);font-style:italic;quotes:"\201C" "\201D"}
+.inds ul{margin:10px 0 0;padding-left:20px;color:var(--muted);font-size:16px}
+.inds li{margin:3px 0}
+@media (max-width:760px){.inds{grid-template-columns:1fr}}
+
+/* about + contact */
+.about p{max-width:780px;font-size:19px;color:var(--muted)}
+.about p.goal{color:var(--ink);font-family:'Libre Baskerville',serif;font-size:21px;line-height:1.5;border-left:3px solid var(--gold);padding-left:18px;margin-top:22px}
+.contact{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:start}
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:15px;font-weight:600}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid #CFC7B8;border-radius:10px;padding:12px 13px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:transparent}
+textarea{min-height:120px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.formnote{font-size:15px;color:var(--muted);margin:0}
+#formStatus{font-size:16px;margin:0}
+#formStatus.ok{color:#1E6B45}#formStatus.err{color:#A33A2B}
+.mail{font-family:'Libre Baskerville',serif;font-size:24px;font-weight:700;display:inline-block;margin-top:8px}
+@media (max-width:860px){.contact{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+.legal{padding:44px 0}
+.legal h2{font-size:22px}.legal p{color:var(--muted);max-width:820px;font-size:16px}
+footer{border-top:1px solid var(--line);padding:30px 0 100px;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Trivon home">
+      <svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="35" r="17" fill="none" stroke="#2F6F6A" stroke-width="5"/><path d="M12 13h40M32 13v40" stroke="#1E2A38" stroke-width="5" stroke-linecap="round"/></svg>
+      <span>TRIVON</span>
+    </a>
+    <div class="navlinks">
+      <a class="sec" href="#ideas">What we do</a>
+      <a class="sec" href="#free">Free tools</a>
+      <a class="sec" href="#how">How it works</a>
+      <a class="sec" href="#industries">Industries</a>
+      <a class="sec" href="#about">About</a>
+      <a class="sec" href="#contact">Contact</a>
+      <button class="menubtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <a class="btn small" href="/intake">Tell us<span class="long"> what you need</span></a>
+    </div>
+    <div class="menu" id="menu">
+      <a href="#ideas">What we do</a>
+      <a href="#free">Free tools</a>
+      <a href="#how">How it works</a>
+      <a href="#industries">Industries</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <h1>Your people. Their AI. <span class="accent">One connected business.</span></h1>
+    <p class="body">We're operations people. We use AI every day to run a real company, and we help other teams do the same. Your people stay in charge. The AI does the digging, the drafting and the chasing.</p>
+    <p class="body" style="margin-top:12px">We connect the email, files and software you already use, so everyone can see where things stand and routine work stops piling up.</p>
+    <div class="cta-row">
+      <a class="btn" href="/intake">Tell us what you need</a>
+      <a class="btn ghost" href="#free">Browse the free tools</a>
+    </div>
+    <a class="freebar" href="#free"><b>Tool #1</b> Follow-up tracker starter: a sheet and a prompt for the AI you already use →</a>
+    <div class="hooks">
+      <div class="hook"><h3>See where things stand</h3><p>Cash, open work and what's overdue, in one view that stays current.</p></div>
+      <div class="hook"><h3>Ask and get an answer</h3><p>Ask in plain words. The answer comes from your own records, with the source attached.</p></div>
+      <div class="hook"><h3>Replies, ready to go</h3><p>Requests get logged and routed, and a reply is drafted from your records for someone to check and send.</p></div>
+      <div class="hook"><h3>Follow-ups that don't slip</h3><p>Reminders, renewals and chasers drafted on time, so nothing waits on someone's memory.</p></div>
+    </div>
+  </div>
+</header>
+
+<section id="demos">
+  <div class="wrap">
+    <div class="eyebrow">Sample dashboards</div>
+    <h2>Everything in one place, with the next step ready for your OK.</h2>
+    <p class="lede">Four made-up companies, so the numbers are invented and your results will differ.</p>
+    <div class="tabs" role="tablist" id="demoTabs"></div>
+    <div class="dash" id="demo" role="tabpanel" aria-live="polite">
+      <ul class="nojs">
+        <li><b>Real estate.</b> A property manager sees open repairs, rent collected, leases coming up, and what to approve next.</li>
+        <li><b>E-commerce.</b> A store owner sees real profit per order after fees and ads, and which ads lose money.</li>
+        <li><b>Wholesale.</b> A distributor sees POs pulled from email, which ones need a person, stock shortfalls and past-due accounts.</li>
+        <li><b>Logistics.</b> A freight broker sees late loads, quotes waiting, and missing PODs holding up invoices.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="think">
+  <div class="wrap">
+    <div class="eyebrow">How we think about AI</div>
+    <h2>A good tool in good hands.</h2>
+    <p class="lede">AI is a tool, like a sharp assistant or a good spreadsheet. It should make your people better at their work, not stand in for their judgment. Everything we build follows three rules:</p>
+    <div class="rules">
+      <div class="rule"><h3>People decide.</h3><p>The AI drafts and prepares. A person approves anything that matters, and anything routine runs only under rules you set.</p></div>
+      <div class="rule"><h3>Show the source.</h3><p>Answers point back to the record they came from, so anyone can check.</p></div>
+      <div class="rule"><h3>Keep a record.</h3><p>Every action taken through the system is logged with who, when and why.</p></div>
+    </div>
+    <p class="onemore">One more thing: sometimes the best answer is AI. Sometimes it's a better process, a spreadsheet or a simple automation. We start with what works, not with what we'd like to sell.</p>
+  </div>
+</section>
+
+<section id="team">
+  <div class="wrap">
+    <div class="eyebrow">For your team</div>
+    <h2>What changes for the people doing the work.</h2>
+    <p class="lede">We start with the tools your team already knows, and add new ones only where they help. People ask in the email or team chat they already use, and we train everyone so they get the most out of it.</p>
+    <table class="ba">
+      <thead><tr><th scope="col">Role</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+      <tbody>
+        <tr><td>Owner</td><td>Numbers arrive at month-end.</td><td>One screen each morning shows what's stuck and what needs your OK.</td></tr>
+        <tr><td>Office manager or front desk</td><td>Hours go to retyping, chasing and reminding.</td><td>Requests are logged and routed, and reminders are drafted.</td></tr>
+        <tr><td>Sales and customer service</td><td>The reply waits while someone hunts for the answer.</td><td>A drafted reply arrives with the facts attached.</td></tr>
+        <tr><td>Bookkeeping and finance</td><td>Invoices and payments get matched by hand.</td><td>Matches, past-dues and statements are drafted for review.</td></tr>
+        <tr><td>Operations</td><td>Stock, orders and shipments live in five places.</td><td>One view shows what's late and who owns it.</td></tr>
+        <tr><td>Everyone</td><td>The answer lives in one person's head or inbox.</td><td>Anyone can ask and get it from the shared record.</td></tr>
+      </tbody>
+    </table>
+
+    <div class="solo">
+      <h3>Just you?</h3>
+      <p>Running a business on your own often means being the salesperson, the office manager, customer service and the decision-maker all at once. We connect your email, files and software, and set you up to work from one window with the AI you like. Everything runs on your own accounts. You don't need a big team to work like an organized company.</p>
+    </div>
+
+    <h3 class="faqh">Common questions</h3>
+    <div class="faq">
+      <details open><summary>Will this replace anyone?</summary><p>It's built to take the busywork, not the people. People still make the decisions and talk to your customers. Most teams put the time back into the work they were hired to do.</p></details>
+      <details open><summary>What if the AI gets something wrong?</summary><p>Anything going to a customer or moving money waits for a person to approve it. The one exception is routine answers you've chosen to let it send on its own, and you can turn that off any time. Every action is logged.</p></details>
+      <details open><summary>Where does our data live?</summary><p>Your business records stay in your own accounts, and each person sees what their role allows. We connect through each tool's official connections, and you can take our access back at any time.</p></details>
+      <details><summary>Does anyone else see it?</summary><p>The AI and software services you connect handle data under their own terms. Files you attach to our questionnaire are stored encrypted in Trivon's private storage, and only the Trivon team can see them.</p></details>
+      <details><summary>Does the AI learn from our data?</summary><p>That depends on the AI plan you use. We check it with you and choose plans and settings that keep your business data out of training.</p></details>
+      <details><summary>Our people already use their own AI. Is that a problem?</summary><p>It's common, and it's usually where the good ideas are. The risk is company information ending up in personal accounts nobody can see. Everyone can keep the AI they like, as long as it supports connecting to outside tools. We help you agree which tools are fine, connect them to the shared records, and set a short, plain policy. Anything that runs on its own runs on company accounts, not one person's.</p></details>
+      <details><summary>Do we have to learn new software?</summary><p>Not much. Your team keeps using email, chat and spreadsheets, and adds one dashboard, and a task tool if you want one. We train everyone when we hand it over.</p></details>
+      <details><summary>What do you need from us?</summary><p>Someone who can set up access to your systems, an hour or two for a first walkthrough, and a person to approve what goes out. Wherever a tool allows it, you give us access through its own sharing settings, like adding us as a user or approving a connection, instead of sharing passwords. You can take it back any time.</p></details>
+      <details><summary>Will we have to pay for other software?</summary><p>Sometimes. See "Other costs" under <a href="#how">pricing</a>. You'll see every added cost before anything starts.</p></details>
+      <details><summary>Can we use this without sharing anything sensitive?</summary><p>Yes. Tell us what's off limits, and we'll build around it. We confirm privacy requirements with you before we touch anything personal.</p></details>
+      <details><summary>What happens after we talk?</summary><p>You get a short written proposal: what we'd set up first, the price and the timing. There's no commitment until you agree to it.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="ideas">
+  <div class="wrap">
+    <div class="eyebrow">Ideas to start from</div>
+    <h2>Pick what sounds useful. Add your own. We'll take it from there.</h2>
+    <p class="lede">Tap any idea to add it to your list, then send it. We'll start the conversation from what you picked.</p>
+
+    <div class="group"><h3>Bring your business together</h3>
+      <div class="ideas">
+        <button type="button" class="idea" data-id="everyones-ai" aria-pressed="false"><b>Everyone's AI, working together</b><span class="t">Your people may already use ChatGPT, Claude, Gemini or Grok, each on their own with different information. Let everyone keep the one they like. We point them all at the same company records and procedures, so everyone works from the same facts and less company information lives in personal accounts. One person starts a task, another picks it up, and the company keeps the record.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="company-agents" aria-pressed="false"><b>Agents that belong to the company</b><span class="t">An AI agent is a helper that does a routine job on its own: sorting email, collecting information, preparing reports, drafting replies, tracking follow-ups. We set these up on company accounts with their own approved permissions, not on one person's login, so routine work doesn't stop when someone takes a vacation or moves on. They follow your rules, and a person approves what matters.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="tasks" aria-pressed="false"><b>Tasks that don't get lost</b><span class="t">Requests from email and chat become tasks with an owner and a due date, in a task tool that connects with the rest of your systems. If yours doesn't, we'll help you pick one that does. The AI can create, assign and update tasks. People do the work.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="write-it-down" aria-pressed="false"><b>Write it down once</b><span class="t">Procedures and a communication style sheet, so your team and the AI work the same way and sound the same. A professional editor reviews what matters. The business leans less on any one person.</span><span class="pick">+ Add to my list</span></button>
+      </div>
+    </div>
+
+    <div class="group"><h3>Make everyday work easier</h3>
+      <div class="ideas">
+        <button type="button" class="idea" data-id="customers-faster" aria-pressed="false"><b>Answer customers faster</b><span class="t">Slow service usually isn't a caring problem. It's a digging problem: order status, account history, the last email, the right policy. The AI pulls the facts together and drafts the reply, so your team answers in minutes. For routine questions you choose, it can reply on its own.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="follow-ups" aria-pressed="false"><b>Never miss a follow-up</b><span class="t">Reminders, renewals, overdue notices and thank-yous, drafted in your voice and ready on schedule for your team to send.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="money" aria-pressed="false"><b>Know where the money goes</b><span class="t">Profit by product, customer and channel, pulled from your bank, payment, store and accounting systems. See what each ad or promotion actually earns.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="paperwork" aria-pressed="false"><b>Get through the paperwork</b><span class="t">Orders, invoices, shipping documents and reports are read from email and drafted in your system. Nothing is entered or sent until a person approves it. Your inbox gets the same help each morning: real requests routed, pitches filed, and a short note on what matters.</span><span class="pick">+ Add to my list</span></button>
+      </div>
+    </div>
+
+    <div class="group"><h3>Run a stronger business</h3>
+      <div class="ideas">
+        <button type="button" class="idea" data-id="records" aria-pressed="false"><b>Records ready when someone asks</b><span class="t">Logs and checklists are kept as the work happens, so an inspection, audit or tough question doesn't turn into a scramble.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="big-calls" aria-pressed="false"><b>Make the big calls with the facts</b><span class="t">For a price change, a new supplier, a hire or a lease, we gather the facts and their sources, flag any number nobody can back up, and lay out the tradeoffs. You get a record of what was known and who decided. It advises. You decide.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="fresh-look" aria-pressed="false"><b>A fresh look at how you work now</b><span class="t">Whatever you bring us in for, we'll also tell you what we notice along the way. No pitch. You decide what's worth acting on.</span><span class="pick">+ Add to my list</span></button>
+      </div>
+      <div class="other">
+        <label for="ideaOther">Something else?</label>
+        <p>Tell us in your own words what you need done.</p>
+        <textarea id="ideaOther" maxlength="600" style="min-height:80px" placeholder="For example: our quotes take two days to go out"></textarea>
+      </div>
+    </div>
+    <div class="sendrow"><a class="btn" id="sendList" href="/intake">Send my list</a><small id="pickCount">Nothing picked yet. You can still start.</small></div>
+  </div>
+</section>
+
+<section id="free">
+  <div class="wrap">
+    <div class="eyebrow">Free tools and notes</div>
+    <h2>Doing it yourself? Good. Start here.</h2>
+    <p class="lede">Plenty of teams can set this up on their own, and we're happy to help them get going. Every week or two we share a free tool from our own work, with a short note on how we use it. Take what's useful. If you'd rather have a hand, <a href="/intake">tell us what you need</a>.</p>
+    <div class="tool">
+      <div>
+        <span class="badge">Tool #1</span>
+        <h3>Follow-up tracker starter</h3>
+        <p>A shared sheet for open requests and follow-ups, with a ready-made prompt for any AI that can read a spreadsheet. It tells you what's due and drafts the reminders. You check them and send. It's the simplest version of how we work.</p>
+        <div class="links">
+          <a class="btn" href="/tools/follow-up-tracker">Read the note</a>
+          <a class="btn ghost" href="/tools/follow-up-tracker.xlsx" download>Download the sheet</a>
+        </div>
+        <p class="warn">No sign-up needed. Please leave out anything sensitive, like patient details, passwords or ID numbers, before you share a sheet with an AI.</p>
+      </div>
+      <div class="sheetmock" aria-hidden="true">
+        <table>
+          <tr><th>Who</th><th>What's needed</th><th>Due</th><th>Owner</th></tr>
+          <tr><td>Harbor Hotels</td><td>Signed quote</td><td class="due">Overdue</td><td>Dana</td></tr>
+          <tr><td>Rivera Plumbing</td><td>Confirm Tue visit</td><td>Today</td><td>Sam</td></tr>
+          <tr><td>Metro Offices</td><td>New ship-to address</td><td>Fri</td><td>Dana</td></tr>
+          <tr><td>Bayside Clinic</td><td>Renewal reminder</td><td>Next week</td><td>Lee</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="eyebrow">How it works</div>
+    <h2>We set it up together. Your team runs it.</h2>
+    <div class="steps">
+      <div class="step"><h3>A few minutes of questions</h3><p>By voice or typing. Or <a href="#contact">ask for a call</a> instead.</p></div>
+      <div class="step"><h3>A fresh look and a demo</h3><p>We show you what this could look like on your kind of work, point out anything we noticed, and decide together what to set up first.</p></div>
+      <div class="step"><h3>Build</h3><p>We set it up and test it on your real data.</p></div>
+      <div class="step"><h3>Handover</h3><p>Hands-on training for your team, written procedures and a communication style sheet. Then your team takes it from here.</p></div>
+      <div class="step"><h3>Support</h3><p>As much or as little as you want.</p></div>
+    </div>
+    <p class="works"><b>Works with the tools you have.</b> We connect to the software you already use, and we start with the tools your team knows. It's built to move with you if you switch AI tools.</p>
+    <div class="split">
+      <div class="panel">
+        <h3>Your data stays yours</h3>
+        <ul>
+          <li>Built in your own accounts, never ours</li>
+          <li>Your people approve what matters</li>
+          <li>Every action taken through the system is logged</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Projects start at</h3>
+        <div class="price">$5,000</div>
+        <p>The price depends on the size of your company and how many systems we connect. Ongoing support is optional, and the first call is free. Just you, or a small team? Tell us, and we'll scope a smaller first step.</p>
+        <p><b style="color:var(--ink)">Other costs.</b> Besides our fee, some setups need a subscription or plan upgrade, like an AI plan, or a higher tier of a tool that allows outside connections. We list every one in the proposal before you agree, and we look for the low-cost or low-tech option first.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="examples">
+  <div class="wrap">
+    <div class="eyebrow">Examples</div>
+    <h2>Where the hours go, and what changes.</h2>
+    <p class="lede">These are illustrations: one made-up company and three scenarios built on published research. None is a client story. We keep our own company's numbers private.</p>
+    <div class="studies">
+      <article class="study">
+        <div class="kind">Made-up example</div>
+        <h3>Specialty food manufacturer</h3>
+        <p class="note">An invented company, to show how this works.</p>
+        <dl>
+          <dt>Before</dt><dd>Several shared inboxes, inventory tracked in more than one place, retailer paperwork done by hand, and monthly numbers that arrive weeks late.</dd>
+          <dt>What we'd set up</dt><dd>Every company email logged and sorted, one view across its two plants, landed cost per product, and retailer pallet labels and packing slips made from one source.</dd>
+          <dt>The goal</dt><dd>Hours of retyping back every week, and the month's numbers ready while they still matter.</dd>
+        </dl>
+      </article>
+      <article class="study">
+        <div class="kind">Example</div>
+        <h3>Wholesale distributor</h3>
+        <dl>
+          <dt>The problem</dt><dd>Customer POs arrive as PDFs by email and get retyped into the order system. In a 2025 survey, 88% of B2B companies said manual work grows as orders get more complex.</dd>
+          <dt>What we'd set up</dt><dd>POs read from the inbox and drafted as orders. Anything with a mismatched price or item gets flagged for a person to check.</dd>
+          <dt>The goal</dt><dd>Orders in minutes instead of hours, fewer typos, and more staff time for customers.</dd>
+        </dl>
+        <div class="src">Source: Forrester Consulting for Sana Commerce, via <a href="https://itbrief.co.uk/story/b2b-suppliers-still-stuck-with-manual-order-processing" rel="noopener" target="_blank">IT Brief</a></div>
+      </article>
+      <article class="study">
+        <div class="kind">Example</div>
+        <h3>Property management</h3>
+        <dl>
+          <dt>The problem</dt><dd>Rental owners judge managers first on response time (43%) and maintenance turnaround (31%), while requests sit in inboxes.</dd>
+          <dt>What we'd set up</dt><dd>Every request logged, assigned and timed. Tenant updates drafted for the office to send. Owner reports ready each month.</dd>
+          <dt>The goal</dt><dd>Faster turnaround, and you can show it to owners.</dd>
+        </dl>
+        <div class="src">Source: Buildium 2026 Rental Owners' Survey, via <a href="https://www.buildium.com/blog/how-rental-owners-evaluate-a-property-managers-performance/" rel="noopener" target="_blank">Buildium</a></div>
+      </article>
+      <article class="study">
+        <div class="kind">Example</div>
+        <h3>Freight broker or 3PL</h3>
+        <dl>
+          <dt>The problem</dt><dd>Quote requests come in as emails, PDFs and spreadsheets, and shippers increasingly give the load to whoever answers first.</dd>
+          <dt>What we'd set up</dt><dd>Requests read into a quote draft using your rates and margins, late loads flagged with check-call drafts, and a morning list of what's late.</dd>
+          <dt>The goal</dt><dd>Quotes go out in minutes, and you make fewer check calls.</dd>
+        </dl>
+        <div class="src">Source: <a href="https://www.trinetix.com/insights/3pl-freight-automation" rel="noopener" target="_blank">Trinetix, freight quoting automation</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="industries">
+  <div class="wrap">
+    <div class="eyebrow">Industries</div>
+    <h2>What it looks like in your line of work.</h2>
+    <p class="lede">Every company is different. Here's where we usually start. Sound familiar?</p>
+    <div class="inds">
+      <details open><summary>Wholesale and distribution</summary><q>POs come in by email and someone types them in by hand.</q><ul><li>Customer POs read from email and drafted as orders for your approval</li><li>Order status and backorder alerts sent to the right person</li><li>Retailer compliance documents drafted to match each retailer's rules, then checked by a person</li></ul></details>
+      <details><summary>Manufacturing and CPG</summary><q>Lots, inventory and paperwork live in five different places.</q><ul><li>Inventory, lots and expiry dates kept in sync across systems</li><li>Pallet labels, packing slips and retailer forms made from one source</li><li>Supplier invoices read and matched to POs</li></ul></details>
+      <details><summary>Logistics and freight</summary><q>Half the day is chasing BOLs, PODs and pickup times.</q><ul><li>Shipments, BOLs and appointments tracked in one place</li><li>Carrier emails turned into status updates</li><li>A morning summary of what's late and who owns it</li></ul></details>
+      <details><summary>E-commerce and DTC brands</summary><q>I don't know my real profit per order until the accountant tells me.</q><ul><li>Daily sales from every store and marketplace, with fees, cost and profit per order</li><li>Ad spend against revenue by channel, so you can see where money leaks</li><li>Support emails sorted, with replies drafted in your brand voice</li></ul></details>
+      <details><summary>Real estate and property management</summary><q>Tenant requests, vendors and leases are scattered across inboxes.</q><ul><li>Maintenance requests logged, assigned and tracked</li><li>Lease dates, renewals and rent status at a glance</li><li>Owner reports ready each month</li></ul></details>
+      <details><summary>Construction and trades</summary><q>By the time we see job costs, the job is over.</q><ul><li>Job costs and change orders tracked as they happen</li><li>Quotes and proposals drafted from past jobs</li><li>Crew and site updates collected from the field</li></ul></details>
+      <details><summary>Accounting and bookkeeping firms</summary><q>Clients send documents everywhere except where we need them.</q><ul><li>Client documents collected, named and filed</li><li>Month-end checklists that track themselves</li><li>Client follow-ups drafted and ready to send</li></ul></details>
+      <details><summary>Law firms and professional services</summary><q>Intake, deadlines and billing all depend on someone remembering.</q><ul><li>New inquiries captured and routed quickly</li><li>Deadlines and matter status in one view</li><li>Letters and emails drafted from your templates</li><li>We confirm confidentiality requirements with you before we touch any client files</li></ul></details>
+      <details><summary>Medical, dental and clinic offices</summary><q>The front desk is buried in calls, forms and follow-ups.</q><ul><li>Appointment reminders and intake paperwork tracked so nothing slips</li><li>Billing and insurance follow-ups tracked until they're closed</li><li>Office admin only. We confirm privacy requirements with you before we touch any patient information.</li></ul></details>
+      <details><summary>Nonprofits and schools</summary><q>We're stretched thin, and every funder report starts from scratch.</q><ul><li>Grant deadlines and reporting requirements tracked in one place</li><li>Donor, member and family emails sorted, with thank-yous and replies drafted</li><li>Program numbers pulled together for board and funder reports</li></ul></details>
+      <details><summary>Agencies and service businesses</summary><q>Everyone has their own AI, and every client deliverable looks different.</q><ul><li>One shared AI setup with your procedures and style sheet built in</li><li>Client reports drafted for your review</li><li>Proposals and follow-ups drafted the same day</li></ul></details>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <div class="eyebrow">Who we are</div>
+    <h2>Working people, not an AI company.</h2>
+    <p>We're a small team of owner-operators. We've spent years running businesses from the big picture to the day-to-day: sales, marketing, operations, manufacturing, quality control, logistics, trade shows, cash flow and projections, plus the inboxes, paperwork, numbers and follow-ups in between. We built this for our own company first and use it there every day. Now we share what works, free where we can, and hands-on when you want help.</p>
+    <p class="goal">The goal is to leave your team more capable and your business less dependent on any one person, including us.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <div class="eyebrow">Get in touch</div>
+      <h2>Tell us where your time goes.</h2>
+      <p class="lede">We'll tell you what we'd set up first. No pitch deck, no pressure. You'll hear back within two business days.</p>
+      <p class="lede" style="margin-top:24px"><b style="color:var(--ink)">Want a demo built around your work?</b> <a href="/intake">Answer a few minutes of questions</a>, by voice or typing.</p>
+      <p class="lede" style="margin-top:16px"><b style="color:var(--ink)">Prefer email?</b><br><a class="mail" href="mailto:info@trivon.ai?subject=Trivon%20inquiry">info@trivon.ai</a></p>
+    </div>
+    <form id="contactForm" novalidate>
+      <div class="row2">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Work email<input name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <div class="row2">
+        <label>Company<input name="company" autocomplete="organization"></label>
+        <label>Team size
+          <select name="team_size">
+            <option value="">Choose one</option>
+            <option>Just me</option><option>2–5</option><option>6–20</option><option>21–50</option><option>51–200</option><option>200+</option>
+          </select>
+        </label>
+      </div>
+      <label>Phone (optional)<input name="phone" type="tel" autocomplete="tel"></label>
+      <label>What eats most of your time?<textarea name="message" required placeholder="Email, data entry, reports, chasing paperwork, customer replies..."></textarea></label>
+      <div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn" type="submit" id="sendBtn">Send</button>
+      <p id="formStatus" role="status" aria-live="polite"></p>
+      <p class="formnote">We only use your details to reply to you.</p>
+    </form>
+  </div>
+</section>
+
+<section class="legal" id="tools-policy">
+  <div class="wrap">
+    <h2>How we work with your tools</h2>
+    <p>We connect to your software only in the ways its maker allows. If a provider doesn't offer a permitted way in, we'll tell you plainly, and we can ask them for access together, work from the reports they already send, or help you compare other providers. We're not affiliated with any of them, and their terms and fees are between you and them.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Trivon.ai</div>
+    <div><a href="mailto:info@trivon.ai">info@trivon.ai</a></div>
+  </div>
+</footer>
+
+<div class="pickbar" id="pickbar" aria-live="polite">
+  <div class="wrap">
+    <span id="pickbarText">1 idea picked</span>
+    <span><button type="button" class="clear" id="clearPicks">Clear</button> &nbsp; <a class="btn small" id="sendList2" href="/intake">Send my list</a></span>
+  </div>
+</div>
+
+<script>
+const FORM_ENDPOINT = "https://vevhgxrasww4m2xfadti655bja0mphjc.lambda-url.us-east-1.on.aws/";
+const form = document.getElementById('contactForm');
+const statusEl = document.getElementById('formStatus');
+const btn = document.getElementById('sendBtn');
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const d = Object.fromEntries(new FormData(form).entries());
+  if (d.website) return;
+  if (!d.name || !d.email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email) || !d.message) {
+    statusEl.className = 'err'; statusEl.textContent = 'Please add your name, a valid email and a short note.'; return;
+  }
+  btn.disabled = true; btn.textContent = 'Sending...'; statusEl.textContent = '';
+  try {
+    const r = await fetch(FORM_ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(d)});
+    if (!r.ok) throw new Error(r.status);
+    form.reset(); statusEl.className = 'ok'; statusEl.textContent = "Thanks. We got it, and you'll hear back within two business days.";
+  } catch (err) {
+    statusEl.className = 'err'; statusEl.innerHTML = 'That didn\'t go through. Please email <a href="mailto:info@trivon.ai">info@trivon.ai</a>.';
+  } finally { btn.disabled = false; btn.textContent = 'Send'; }
+});
+
+// Menu
+{const b=document.getElementById('menuBtn'),m=document.getElementById('menu');
+ b.addEventListener('click',e=>{e.stopPropagation();const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);});
+ m.addEventListener('click',()=>{m.classList.remove('open');b.setAttribute('aria-expanded','false');});
+ document.addEventListener('click',e=>{if(!m.contains(e.target)){m.classList.remove('open');b.setAttribute('aria-expanded','false');}});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){m.classList.remove('open');b.setAttribute('aria-expanded','false');}});}
+
+// Idea picker
+{const cards=[...document.querySelectorAll('.idea')],bar=document.getElementById('pickbar'),barText=document.getElementById('pickbarText'),
+  count=document.getElementById('pickCount'),other=document.getElementById('ideaOther'),links=[document.getElementById('sendList'),document.getElementById('sendList2')];
+ function update(){
+  const picked=cards.filter(c=>c.getAttribute('aria-pressed')==='true').map(c=>c.dataset.id);
+  const n=picked.length,note=other.value.trim();
+  const p=new URLSearchParams();if(n)p.set('ideas',picked.join(','));if(note)p.set('note',note.slice(0,600));
+  const href='/intake'+(p.toString()?'?'+p.toString():'');links.forEach(a=>a.href=href);
+  const label=n+(n===1?' idea':' ideas')+' picked'+(note?' plus your note':'');
+  barText.textContent=label;count.textContent=n||note?label+'.':'Nothing picked yet. You can still start.';
+  bar.classList.toggle('show',n>0||!!note);
+ }
+ cards.forEach(c=>c.addEventListener('click',()=>{const on=c.getAttribute('aria-pressed')!=='true';c.setAttribute('aria-pressed',String(on));c.querySelector('.pick').textContent=on?'✓ On my list':'+ Add to my list';update();}));
+ other.addEventListener('input',update);
+ document.getElementById('clearPicks').addEventListener('click',()=>{cards.forEach(c=>{c.setAttribute('aria-pressed','false');c.querySelector('.pick').textContent='+ Add to my list';});other.value='';update();});
+}
+
+// Sample dashboards: made-up companies and numbers
+const DEMOS = [
+ {tab:"Real estate", cap:"A property manager sees open repairs, rent collected, leases coming up, and what to approve next.", name:"Sample property manager · 412 units", kpis:[["Open maintenance","37","9 older than 3 days","bad"],["Avg first response","2.4 h","down from 19 h","good"],["Rent collected","96.1%","$18,400 still due",""],["Leases up in 60 days","22","8 not yet contacted","bad"]],
+  table:{title:"Maintenance requests waiting longest",cols:[["Unit"],["Issue"],["Vendor"],["Days",1],["Status"]],rows:[["Elm 4B","No hot water","Rivera Plumbing","4",["r","Vendor not confirmed"]],["Oak 12","AC not cooling","CoolAir","3",["a","Parts ordered"]],["Elm 1A","Leak under sink","Rivera Plumbing","3",["a","Scheduled Fri"]],["Pine 7C","Dryer not heating","ApplianceCo","2",["g","Tenant updated"]],["Oak 3","Front door lock","LockPro","1",["g","Done today"]]]},
+  bars:{title:"Requests this month by property",items:[["Elm Court",41],["Oak Terrace",33],["Pine Ridge",19],["Maple Row",12]],fmt:v=>v},
+  acts:["Remind Rivera Plumbing about Elm 4B and text the tenant an update","Send renewal offers to the 8 leases nobody has contacted","Email 6 owners their November statements"]},
+ {tab:"E-commerce", cap:"A store owner sees real profit per order after fees and ads, and which ads lose money.", name:"Sample DTC brand · 3 sales channels", kpis:[["Sales, last 7 days","$84,310","+12% vs prior week","good"],["Profit per order","$11.40","after fees, cost and ads",""],["Ad return (ROAS)","2.1x","Meta down to 1.4x","bad"],["Support tickets open","23","4 waiting over 24 h","bad"]],
+  table:{title:"Profit by product, last 30 days",cols:[["Product"],["Orders",1],["Revenue",1],["Profit",1],["Flag"]],rows:[["Starter kit","1,204","$60,200","$19,850",["g","Best margin"]],["Refill 3-pack","2,310","$46,200","$10,120",["g","Steady"]],["Gift box","402","$24,120","$1,310",["r","Shipping eats margin"]],["Travel size","880","$13,200","$2,640",["a","Ad cost rising"]],["Bundle","215","$12,900","-$410",["r","Losing money"]]]},
+  bars:{title:"Revenue by channel, last 7 days",items:[["Own website",41200],["Amazon",29800],["Wholesale",13310]],fmt:v=>"$"+v.toLocaleString()},
+  acts:["Pause the 3 Meta ads under 1.0x return","Raise the Bundle price or drop free shipping on it","Reply to the 4 tickets waiting over 24 hours, in brand voice"]},
+ {tab:"Wholesale", cap:"A distributor sees POs pulled from email, which ones need a person, stock shortfalls and past-due accounts.", name:"Sample distributor · 300 accounts", kpis:[["POs in today","27","19 drafted, ready to approve","good"],["Orders to ship this week","114","6 short on stock","bad"],["Open receivables","$412,900","$61,300 past due",""],["Backorders","38 lines","3 customers waiting > 2 weeks","bad"]],
+  table:{title:"Incoming POs that need a person",cols:[["PO"],["Customer"],["Lines",1],["Value",1],["Why"]],rows:[["78231","Garden State Schools","42","$9,410",["r","2 prices differ from contract"]],["5517-A","Metro Offices","12","$2,180",["a","New ship-to address"]],["44120","Bayside Clinics","8","$1,975",["a","Item discontinued"]],["P-0098","Harbor Hotels","19","$4,620",["g","Ready to approve"]]]},
+  bars:{title:"Past-due receivables by customer",items:[["Garden State Schools",21400],["Harbor Hotels",15800],["Metro Offices",12100],["Bayside Clinics",7000],["Others",5000]],fmt:v=>"$"+v.toLocaleString()},
+  acts:["Approve PO P-0098 and send the confirmation","Email Garden State Schools the contract price list for the 2 lines","Send statements to the 4 accounts more than 30 days past due"]},
+ {tab:"Logistics", cap:"A freight broker sees late loads, quotes waiting, and missing PODs holding up invoices.", name:"Sample freight broker · 9 reps", kpis:[["Loads moving today","86","7 running late","bad"],["Quote requests waiting","14","median reply 6 min","good"],["Margin this week","14.8%","target 15%",""],["PODs missing","11","blocking $38,200 in invoices","bad"]],
+  table:{title:"Loads at risk",cols:[["Load"],["Lane"],["Carrier"],["ETA"],["Status"]],rows:[["L-55120","Newark → Atlanta","Swift Lines","Today 4pm",["r","2 h behind, no update"]],["L-55133","Chicago → Dallas","RoadRunner","Today 6pm",["r","Driver not answering"]],["L-55141","Columbus → Charlotte","BlueLine","Tomorrow 8am",["a","Weather delay"]],["L-55152","Edison → Boston","NorthStar","Today 2pm",["g","On time"]]]},
+  bars:{title:"Quote requests by customer, today",items:[["Acme Foods",5],["Coastal Paper",4],["Delta Parts",3],["Others",2]],fmt:v=>v},
+  acts:["Text Swift Lines and RoadRunner for updated ETAs","Chase the 11 missing PODs and invoice the loads that come back","Send the 3 Acme Foods quotes drafted from your rate sheet"]},
+];
+{const tabs=document.getElementById('demoTabs'),panel=document.getElementById('demo');
+ const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
+ function show(i){
+  [...tabs.children].forEach((b,j)=>b.setAttribute('aria-selected',String(i===j)));
+  const d=DEMOS[i];panel.replaceChildren();
+  const h=el('div','dhead');const left=el('div');left.append(el('b',null,d.name),document.createTextNode(' '),el('span','sample','Sample company · made-up data'));
+  h.append(left,el('span',null,'Kept current from the company\'s own systems'));panel.append(h);panel.append(el('p','cap',d.cap));
+  const k=el('div','kpis');d.kpis.forEach(([l,v,sub,cls])=>{const c=el('div','kpi');c.append(el('div','l',l),el('div','v',v),el('div','s '+(cls||''),sub));k.append(c);});panel.append(k);
+  const g=el('div','dgrid');
+  const tc=el('div','dcard');tc.append(el('h4',null,d.table.title));const tb=el('table'),hr=el('tr');d.table.cols.forEach(([c,n])=>hr.append(el('th',n?'n':'',c)));tb.append(hr);
+  d.table.rows.forEach(r=>{const tr=el('tr');r.forEach((v,j)=>{const td=el('td',d.table.cols[j][1]?'n':'');if(Array.isArray(v))td.append(el('span','flag '+v[0],v[1]));else td.textContent=v;tr.append(td);});tb.append(tr);});
+  const sc=el('div');sc.style.overflowX='auto';sc.append(tb);tc.append(sc);
+  const bc=el('div','dcard');bc.append(el('h4',null,d.bars.title));const bs=el('div','bars');const max=Math.max(...d.bars.items.map(x=>x[1]));
+  d.bars.items.forEach(([n,v])=>{const r=el('div','brow'),t=el('div','t'),i2=el('i');i2.style.width=(100*v/max)+'%';t.append(i2);r.append(el('span',null,n),t,el('span','v',d.bars.fmt(v)));bs.append(r);});bc.append(bs);
+  g.append(tc,bc);panel.append(g);
+  const a=el('div','acts');a.append(el('h4',null,'Ready for you to approve'));
+  d.acts.forEach(t=>{const r=el('div','act'),b=el('button',null,'Approve');b.type='button';b.addEventListener('click',()=>{b.textContent='Done (sample)';b.classList.add('done');b.disabled=true;});r.append(el('span',null,t),b);a.append(r);});
+  panel.append(a);
+ }
+ DEMOS.forEach((d,i)=>{const b=el('button',null,d.tab);b.type='button';b.setAttribute('role','tab');b.addEventListener('click',()=>show(i));tabs.append(b);});
+ show(0);}
+</script>
+</body>
+</html>

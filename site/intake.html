@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tell us what you need | Trivon</title>
+<meta name="description" content="A few questions about how your business runs, so we can show you what this could look like on your kind of work.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FAF7F2'/%3E%3Ccircle cx='32' cy='35' r='16' fill='none' stroke='%232F6F6A' stroke-width='5'/%3E%3Cpath d='M13 14h38M32 14v38' stroke='%231E2A38' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF7F2;--card:#FFFFFF;--soft:#F3EFE7;--ink:#1E2A38;--muted:#5A6472;--teal:#2F6F6A;--teal-d:#245854;--gold:#B07D2B;--line:#E6E0D5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Source Sans 3',system-ui,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--teal)}h1,h2{font-family:'Libre Baskerville',Georgia,serif;margin:0;letter-spacing:-.01em}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+nav{border-bottom:1px solid var(--line)}nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Libre Baskerville',serif;font-weight:700;font-size:19px;letter-spacing:.12em;color:var(--ink);text-decoration:none}
+main.wrap{padding-top:44px;padding-bottom:80px}h1{font-size:clamp(32px,6vw,46px);line-height:1.15}.lede{color:var(--muted);margin:14px 0 0}
+.paths{margin:14px 0 0;padding-left:20px;color:var(--muted)}.paths li{margin:4px 0}.paths b{color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;margin-top:26px}
+label{display:block;font-size:15px;font-weight:600;color:var(--ink);margin:0 0 6px}
+input,textarea,select{width:100%;background:#fff;color:var(--ink);border:1px solid #CFC7B8;border-radius:10px;padding:13px 14px;font:inherit;font-size:17px}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#5A6472 50%),linear-gradient(135deg,#5A6472 50%,transparent 50%);background-position:calc(100% - 22px) 52%,calc(100% - 16px) 52%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+.other{margin-top:10px}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--teal);border-color:transparent}
+textarea{min-height:140px;resize:vertical}.row{display:grid;gap:16px;margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--teal);color:#fff;font-weight:700;border:0;border-radius:10px;padding:13px 20px;font-size:17px;cursor:pointer;font-family:inherit;text-decoration:none}
+.btn:hover{background:var(--teal-d)}.btn:disabled{opacity:.5;cursor:default}
+.btn.ghost{background:transparent;color:var(--teal);border:2px solid var(--teal);padding:11px 18px}
+.btn.mic{background:#fff;color:var(--ink);border:1px solid #CFC7B8}
+.btn.mic.on{background:#A33A2B;border-color:#A33A2B;color:#fff}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;align-items:center}
+.q{font-family:'Libre Baskerville',serif;font-size:clamp(20px,3.2vw,25px);line-height:1.35;margin:0 0 18px}
+.meta{display:flex;justify-content:space-between;color:var(--muted);font-size:14px;margin-bottom:10px}
+.bar{height:6px;background:var(--soft);border-radius:6px;overflow:hidden;margin-bottom:22px}.bar i{display:block;height:100%;background:var(--teal);width:0;transition:width .4s}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.chip{font-size:13px;background:var(--soft);color:var(--muted);border-radius:999px;padding:5px 12px}
+.note{color:var(--muted);font-size:15px;margin-top:12px}.err{color:#A33A2B;font-size:15px;margin-top:10px;min-height:1em}
+.past{margin-top:22px;border-top:1px solid var(--line);padding-top:14px}.past details{color:var(--muted);font-size:15px}
+.past p{margin:8px 0}.past b{color:var(--ink);font-weight:600}
+.drop{border:1.5px dashed #CFC7B8;border-radius:14px;padding:24px;text-align:center;color:var(--muted);cursor:pointer;background:var(--bg)}
+.drop.over{border-color:var(--teal);color:var(--ink)}.files{list-style:none;padding:0;margin:12px 0 0;font-size:15px;color:var(--muted)}
+.files li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line)}
+.hidden{display:none!important}.hp{position:absolute;left:-5000px}
+.qfiles{list-style:none;padding:0;margin:10px 0 0;font-size:14px;color:var(--muted)}.qfiles li{padding:3px 0}
+#review h3{font-family:'Libre Baskerville',serif;font-size:17px;margin:18px 0 4px}#review p{margin:4px 0;color:var(--muted)}#review .f{font-size:14px;color:var(--muted)}
+.picks{background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:14px 16px;margin-bottom:18px}
+.picks h3{margin:0 0 6px;font-size:15px}.picks ul{list-style:none;margin:0;padding:0}.picks li{display:flex;justify-content:space-between;gap:10px;padding:4px 0;font-size:16px}
+.picks button{font:inherit;font-size:14px;background:none;border:0;color:var(--teal);text-decoration:underline;cursor:pointer}
+.choose{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.choose button{font:inherit;text-align:left;background:#fff;border:2px solid var(--line);border-radius:12px;padding:14px 16px;cursor:pointer;color:var(--ink)}
+.choose button b{display:block;font-size:18px}.choose button span{color:var(--muted);font-size:15px}
+.choose button:hover{border-color:var(--teal)}
+@media (max-width:560px){.choose{grid-template-columns:1fr}}
+.printonly{display:none}
+@media print{body{background:#fff;color:#111;font-size:12pt}nav,.demo,.btn,.drop,.note,.err,#s-start,#s-q,#s-quick,.row,.files,label,.noprint,main>h1,main>.lede,main>.paths,#s-end,#s-done{display:none!important}
+.card{background:#fff;border:0;padding:0;margin:0}#review p{color:#222}#review .f{color:#555}h1,h2{color:#111}.printonly{display:block}.hidden{display:none!important}a{color:#111}}
+.demo{background:#F6EBD6;color:#6E4D16;font-size:14px;padding:8px 14px;border-radius:10px;margin-top:18px}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="/" aria-label="Trivon home"><svg width="24" height="24" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="35" r="17" fill="none" stroke="#2F6F6A" stroke-width="5"/><path d="M12 13h40M32 13v40" stroke="#1E2A38" stroke-width="5" stroke-linecap="round"/></svg>TRIVON</a><a href="/#contact" style="font-size:15px">Contact</a></div></nav>
+<main class="wrap">
+  <h1>Tell us what you need</h1>
+  <p class="lede">Two ways to start:</p>
+  <ul class="paths">
+    <li><b>Quick.</b> Your kind of business, team size, your biggest headache and how to reach you.</li>
+    <li><b>Full.</b> The whole walkthrough, one question at a time, by voice or typing. Each question builds on your last answer, and you can attach sample documents.</li>
+  </ul>
+  <p class="lede">Real details help, but made-up or anonymized examples are fine too. An AI service reads your answers to choose the next question. Only the Trivon team sees your full set of answers and files. Please don't upload confidential patient, student or legal client records at this stage.</p>
+  <div id="demo" class="demo hidden">Preview mode: questions follow a fixed order and nothing is sent.</div>
+
+  <section id="s-start" class="card">
+    <div class="picks hidden" id="picks"><h3>Ideas you picked</h3><ul id="pickList"></ul><p class="note" id="pickNote" style="margin:6px 0 0"></p></div>
+    <div class="row"><div><label for="company">Company name</label><input id="company" autocomplete="organization" maxlength="120" placeholder="Your company or business name"></div>
+    <div><label for="website">Website (optional)</label><input id="website" autocomplete="url" maxlength="200" placeholder="acme.com"></div>
+    <div><label for="industry">What kind of business is it?</label><select id="industry"><option value="">Choose one</option><option>Real estate or property</option><option>Medical, dental or health</option><option>Law, accounting or consulting</option><option>Construction or trades</option><option>Logistics or freight</option><option>Wholesale or distribution</option><option>Manufacturing</option><option>Retail or e-commerce</option><option>Restaurant or hospitality</option><option>Nonprofit or school</option><option>Other</option></select>
+      <input id="industry_other" class="hidden other" maxlength="200" placeholder="Tell us in a few words, e.g. dog grooming, marketing agency"></div>
+    <div><label for="earns">How does the business bring in money?</label><select id="earns"><option value="">Choose one</option><option>Rent or leases</option><option>Fees per job or project</option><option>Hourly or retainer clients</option><option>Patient visits or insurance</option><option>Selling products</option><option>Subscriptions or memberships</option><option>Donations, grants or tuition</option><option>A mix of these</option><option>Other</option></select>
+      <input id="earns_other" class="hidden other" maxlength="200" placeholder="Tell us in a few words"></div></div>
+    <input class="hp" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label>How would you like to go on?</label>
+    <div class="choose">
+      <button type="button" id="goQuick"><b>Quick</b><span>Team size, your biggest headache and how to reach you.</span></button>
+      <button type="button" id="go"><b>Full walkthrough</b><span>One question at a time, by voice or typing.</span></button>
+    </div>
+    <div class="err" id="e-start"></div>
+    <p class="note">Please don't share passwords, bank details or ID numbers.</p>
+  </section>
+
+  <section id="s-quick" class="card hidden">
+    <h2 style="font-size:24px">Quick version</h2>
+    <div class="row" style="margin-top:18px">
+      <div><label for="team">Team size</label><select id="team"><option value="">Choose one</option><option value="Just me">Just me</option><option value="2–5">2–5</option><option value="6–20">6–20</option><option value="21–50">21–50</option><option value="51–200">51–200</option><option value="200+">200+</option></select></div>
+      <div><label for="headache">What's the one thing you most want fixed?</label><textarea id="headache" maxlength="3000" style="min-height:110px" placeholder="For example: quotes take two days to go out"></textarea></div>
+      <div><label for="qname">Your name</label><input id="qname" autocomplete="name" maxlength="120"></div>
+      <div><label for="qemail">Email</label><input id="qemail" type="email" autocomplete="email" maxlength="200"></div>
+      <div><label for="qphone">Phone (optional)</label><input id="qphone" type="tel" autocomplete="tel" maxlength="40"></div>
+    </div>
+    <div class="actions"><button class="btn" id="sendQuick">Send to Trivon</button><button class="btn ghost" type="button" id="quickBack">Back</button></div>
+    <div class="err" id="e-quick"></div>
+  </section>
+
+  <section id="s-q" class="card hidden" aria-live="polite">
+    <div class="meta"><span id="count"></span><span id="pct"></span></div><div class="bar"><i id="bar"></i></div>
+    <p class="q" id="question"></p>
+    <label for="answer" id="alabel">Your answer (edit anything before you continue)</label>
+    <textarea id="answer" maxlength="3000"></textarea>
+    <div class="actions">
+      <button class="btn mic" id="mic" type="button" aria-pressed="false"><span id="micl">&#127908; Talk</span></button>
+      <button class="btn" id="next">Next</button>
+      <button class="btn ghost" id="back" type="button">Back</button>
+      <button class="btn ghost" id="attach" type="button">&#128206; Attach a file</button>
+      <button class="btn ghost" id="stop" type="button">That's enough for now</button>
+      <input type="file" id="qfile" multiple class="hidden">
+    </div>
+    <ul class="qfiles" id="qfiles"></ul>
+    <div class="err" id="e-q"></div>
+    <p class="note" id="micnote"></p>
+    <div class="chips" id="chips"></div>
+    <div class="past" id="past"></div>
+  </section>
+
+  <section id="s-end" class="card hidden">
+    <h2 style="font-size:26px">Thanks. Last step.</h2>
+    <p class="lede" style="font-size:17px">Optional: got something that shows how you work today? A report, a price list, a spreadsheet export, screenshots.</p>
+    <div class="drop" id="drop" tabindex="0">Drop files here or tap to choose (up to 15 files, 25 MB each)<input type="file" id="file" multiple class="hidden"></div>
+    <ul class="files" id="files"></ul>
+    <div class="row" style="margin-top:22px"><div><label for="name">Your name</label><input id="name" autocomplete="name" maxlength="120"></div>
+    <div><label for="email">Email</label><input id="email" type="email" autocomplete="email" maxlength="200"></div>
+    <div><label for="phone">Phone (optional)</label><input id="phone" type="tel" autocomplete="tel" maxlength="40"></div>
+    <div><label for="notes">Anything else (optional)</label><textarea id="notes" maxlength="3000" style="min-height:90px"></textarea></div></div>
+    <button class="btn" id="submit">Send to Trivon</button> <button class="btn ghost" type="button" data-print>Print or save as PDF</button><div class="err" id="e-end"></div>
+  </section>
+
+  <section id="s-done" class="card hidden">
+    <h2 style="font-size:26px">Got it.</h2>
+    <p class="lede noprint" style="font-size:17px">We'll look over your answers and get back to you within two business days. Questions? <a href="mailto:info@trivon.ai">info@trivon.ai</a></p>
+    <div class="actions"><button class="btn" type="button" data-print>Print or save as PDF</button></div>
+  </section>
+  <section id="s-review" class="card hidden"><h2 class="printonly" style="font-size:22px">Trivon intake</h2><div id="review"></div></section>
+</main>
+<script>
+{
+const ENDPOINT = "https://bj3vtzzmbpuc4fv2figugbicte0lodsi.lambda-url.us-east-1.on.aws/";   // intake function URL; empty = preview mode (fixed order, nothing sent)
+const GOALS = [{"id": "what_you_do", "label": "What the business does and for whom", "req": true, "q": "What does {company} do, and who do you do it for?"}, {"id": "team_size", "label": "Team size and locations", "req": true, "q": "How many people work at {company}, counting you, and where are they based?"}, {"id": "work_sources", "label": "Where work and income come from, and the most important relationships", "req": true, "q": "Where does new work or income come from, and who are the most important {who}?"}, {"id": "systems", "label": "Software and tools they run on", "req": true, "q": "What software or tools do you use to run things? For example: {tools}. Email and spreadsheets count too."}, {"id": "numbers", "label": "Where the key numbers live and how fresh they are", "req": true, "q": "When you want to know where things stand, like {nums}, where do you look? How long does it take?"}, {"id": "time_sinks", "label": "Biggest weekly time sinks", "req": true, "q": "What eats the most hours every week that you wish just happened on its own?"}, {"id": "slow_decisions", "label": "Decisions that are slow or made on gut", "req": false, "q": "Which decisions take too long because the information is scattered or late?"}, {"id": "messages", "label": "How calls, emails and messages get handled", "req": false, "q": "How do calls, emails and messages from {who} get answered today, and does anything slip through?"}, {"id": "current_ai", "label": "Current AI use: who uses what, shared or solo", "req": true, "q": "Is anyone on your team using AI yet, or none so far? If so, which tools, and does everyone share one setup or does each person use their own?"}, {"id": "goal_90", "label": "What success looks like in 90 days", "req": true, "q": "If this works, what's different 90 days from now?"}, {"id": "data_rules", "label": "Data rules: what can and cannot leave the company", "req": false, "q": "Is there anything about your data we must handle carefully, like personal details, pricing or contracts?"}, {"id": "timeline", "label": "Timeline and urgency", "req": true, "q": "How soon do you want something running?"}, {"id": "budget", "label": "Budget range", "req": false, "q": "Setup projects start at $5,000. Does that fit, or is your budget different?"}, {"id": "decision_maker", "label": "Who decides and who would use it", "req": true, "q": "Who makes the call on this, and who would use it every day?"}, {"id": "demo_wish", "label": "The one thing they want to see in a demo", "req": true, "q": "If we showed you one thing working on your own kind of work, what should it be?"}];
+const PROFILES = {"Real estate or property": ["tenants, owners or buyers", "property management software and accounting", "vacancies, rent collected or open repairs"], "Medical, dental or health": ["patients and insurers", "practice management or EHR, billing, scheduling", "appointments, no-shows or unpaid claims"], "Law, accounting or consulting": ["clients", "time tracking, billing, CRM, project tools", "billable hours, unpaid invoices or project status"], "Construction or trades": ["customers and contractors", "estimating, scheduling, accounting", "open jobs, crew schedules or money owed"], "Logistics or freight": ["shippers, carriers and receivers", "TMS or load board, warehouse software, accounting", "loads in transit, late deliveries or money owed"], "Wholesale or distribution": ["retailers and distributors", "accounting, inventory or ERP, ordering", "open orders, stock or money owed"], "Manufacturing": ["buyers and distributors", "ERP, inventory, accounting", "production, stock or open orders"], "Retail or e-commerce": ["shoppers and marketplaces", "online store, point of sale, inventory, accounting", "sales, stock or returns"], "Restaurant or hospitality": ["guests and event clients", "point of sale, reservations, staff scheduling, accounting", "covers, labor or food cost"], "Nonprofit or school": ["members, donors, students or families", "donor or student software, accounting", "donations, enrollment or grant deadlines"]}, DEFAULT_PROFILE = ["clients or customers", "accounting, scheduling or a CRM", "cash, open work or what's overdue"], IDEAS = {"everyones-ai": "Everyone's AI, working together", "company-agents": "Agents that belong to the company", "tasks": "Tasks that don't get lost", "write-it-down": "Write it down once", "customers-faster": "Answer customers faster", "follow-ups": "Never miss a follow-up", "money": "Know where the money goes", "paperwork": "Get through the paperwork", "records": "Records ready when someone asks", "big-calls": "Make the big calls with the facts", "fresh-look": "A fresh look at how you work now"};
+const $ = id => document.getElementById(id);
+const show = id => { ["s-start","s-quick","s-q","s-end","s-done"].forEach(s => $(s).classList.toggle("hidden", s !== id));
+  $("s-review").classList.toggle("hidden", !(id === "s-end" || id === "s-done")); if (id === "s-end" || id === "s-done") review(); };
+let sid = null, company = "", history = [], spokenNow = false, local = null;
+if (!ENDPOINT) $("demo").classList.remove("hidden");
+const qs = new URLSearchParams(location.search);
+let ideas = (qs.get("ideas") || "").split(",").filter(x => IDEAS[x]).filter((x, i, a) => a.indexOf(x) === i);
+const siteNote = (qs.get("note") || "").slice(0, 600);
+function showPicks() {
+  $("picks").classList.toggle("hidden", !ideas.length && !siteNote);
+  $("pickList").replaceChildren(...ideas.map(id => { const li = document.createElement("li"), t = document.createElement("span"), b = document.createElement("button");
+    t.textContent = IDEAS[id]; b.type = "button"; b.textContent = "Remove"; b.onclick = () => { ideas = ideas.filter(x => x !== id); showPicks(); }; li.append(t, b); return li; }));
+  $("pickNote").textContent = siteNote ? "Your note: " + siteNote : "";
+}
+showPicks();
+
+async function api(body) {
+  if (!ENDPOINT) return demo(body);
+  const r = await fetch(ENDPOINT, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)});
+  const j = await r.json().catch(() => ({ok: false}));
+  if (!r.ok || !j.ok) throw new Error(j.error || "something went wrong, please try again");
+  return j;
+}
+function ask(q) {
+  const [who, tools, nums] = PROFILES[$("industry").value] || DEFAULT_PROFILE;
+  return q.replace("{company}", company).replace("{who}", who).replace("{tools}", tools).replace("{nums}", nums);
+}
+const pickOther = (sel, box) => { $(sel).onchange = () => { $("e-start").textContent = ""; const o = $(sel).value === "Other"; $(box).classList.toggle("hidden", !o); if (o) $(box).focus(); }; };
+pickOther("industry", "industry_other"); pickOther("earns", "earns_other");
+function business() {
+  const v = (sel, box) => $(sel).value === "Other" ? $(box).value.trim() : $(sel).value;
+  return [v("industry", "industry_other"), v("earns", "earns_other")].filter(Boolean).join(" · ");
+}
+function demo(b) {           // preview: same flow, fixed order, nothing leaves the page
+  if (b.action === "start") { local = {i: 0, req: 0}; }
+  if (b.action === "revise") { local.i = b.index; }
+  if (b.action === "next" || b.action === "revise") { local.i++; local.req = GOALS.slice(0, local.i).filter(x => x.req).length; }
+  if (b.action === "upload" || b.action === "finish" || b.action === "quick") return Promise.resolve({ok: true, done: true, post: null});
+  const g = GOALS[local.i], reqTotal = GOALS.filter(x => x.req).length;
+  return Promise.resolve({ok: true, sid: "preview", done: !g, question: g ? ask(g.q) : null,
+    progress: {required_done: Math.min(local.req, reqTotal), required_total: reqTotal, questions: local.i, max_questions: 22},
+    captured: GOALS.slice(0, local.i).map(x => x.label)});
+}
+function render(j) {
+  if (j.done) { show("s-end"); $("name").focus(); return; }
+  show("s-q");
+  $("question").textContent = j.question; $("answer").value = ""; spokenNow = false; $("answer").focus();
+  showStepFiles(history.length);
+  const p = j.progress, pct = Math.round(100 * p.required_done / p.required_total);
+  $("count").textContent = "Question " + (p.questions + 1); $("pct").textContent = pct + "% of the essentials";
+  $("bar").style.width = pct + "%";
+  $("chips").replaceChildren(...(j.captured || []).map(t => { const c = document.createElement("span"); c.className = "chip"; c.textContent = "✓ " + t; return c; }));
+  $("back").disabled = history.length === 0;
+  const past = $("past"); past.replaceChildren();
+  if (history.length) {
+    const d = document.createElement("details"), s = document.createElement("summary"); s.textContent = "Your answers so far (" + history.length + ")"; d.append(s);
+    history.forEach(h => { const p = document.createElement("p"), b = document.createElement("b"); b.textContent = h.q; p.append(b, document.createElement("br"), h.a); d.append(p); });
+    past.append(d);
+  }
+}
+async function busy(btn, errEl, fn) {
+  btn.disabled = true; $(errEl).textContent = "";
+  try { await fn(); } catch (e) { $(errEl).textContent = e.message; } finally { btn.disabled = false; }
+}
+function basics() {
+  company = $("company").value.trim();
+  if (company.length < 2) throw new Error("Please enter your company or business name.");
+  if (!$("industry").value) throw new Error("Please pick the kind of business, or Other.");
+  if ($("industry").value === "Other" && !$("industry_other").value.trim()) throw new Error("Tell us in a few words what kind of business it is.");
+  if (!$("earns").value) throw new Error("Please pick how the business brings in money, or Other.");
+  if ($("earns").value === "Other" && !$("earns_other").value.trim()) throw new Error("Tell us in a few words how the business brings in money.");
+  return {company, website: $("website").value.trim(), industry: $("industry").value, industry_other: $("industry_other").value.trim(),
+    earns: $("earns").value, earns_other: $("earns_other").value.trim(), ideas, note: siteNote, website_url_confirm: $("hp").value};
+}
+$("go").onclick = () => busy($("go"), "e-start", async () => {
+  const j = await api({action: "start", ...basics()});
+  sid = j.sid; history = []; render(j);
+});
+$("goQuick").onclick = () => { $("e-start").textContent = ""; try { basics(); show("s-quick"); $("team").focus(); } catch (e) { $("e-start").textContent = e.message; } };
+$("quickBack").onclick = () => show("s-start");
+$("sendQuick").onclick = () => busy($("sendQuick"), "e-quick", async () => {
+  const b = basics(), headache = $("headache").value.trim(), name = $("qname").value.trim(), email = $("qemail").value.trim();
+  if (!headache) throw new Error("Tell us the one thing you most want fixed.");
+  if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) throw new Error("Please add your name and a valid email.");
+  await api({action: "quick", ...b, team_size: $("team").value, headache, name, email, phone: $("qphone").value.trim()});
+  $("s-review").classList.add("hidden"); ["s-start","s-quick","s-q","s-end"].forEach(s => $(s).classList.add("hidden")); $("s-done").classList.remove("hidden");
+  $("s-done").querySelector("[data-print]").classList.add("hidden");
+});
+$("company").onkeydown = e => { if (e.key === "Enter") $("go").click(); };
+let reviseAt = null;
+$("next").onclick = () => busy($("next"), "e-q", async () => {
+  stopMic();
+  const a = $("answer").value.trim();
+  if (!a) throw new Error("Type or say an answer, or tap \"That's enough for now\".");
+  const q = $("question").textContent;
+  const j = reviseAt === null ? await api({action: "next", sid, answer: a, spoken: spokenNow})
+                              : await api({action: "revise", sid, index: reviseAt, answer: a, spoken: spokenNow});
+  const step = reviseAt === null ? history.length : reviseAt;
+  if (reviseAt !== null) { history = history.slice(0, reviseAt); reviseAt = null; $("alabel").textContent = "Your answer (edit anything before you continue)"; }
+  history.push({q, a}); Object.keys(stepFiles).forEach(k => { if (+k > step) delete stepFiles[k]; }); render(j);
+});
+$("back").onclick = () => {
+  if (!history.length) return;
+  stopMic();
+  reviseAt = history.length - 1;
+  const h = history[reviseAt];
+  $("question").textContent = h.q; $("answer").value = h.a;
+  $("alabel").textContent = "Change your answer. Questions after this one will be asked again.";
+  showStepFiles(reviseAt); $("answer").focus();
+};
+$("stop").onclick = () => { stopMic(); show("s-end"); };
+
+// speech: the browser's own speech service; the text lands in the box to edit
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+let rec = null, base = "";
+if (!SR) { $("mic").classList.add("hidden"); $("micnote").textContent = "To talk instead of type, use your keyboard's microphone key."; }
+else $("micnote").textContent = "Talk uses your browser's speech service to turn speech into text (in Chrome, that's Google). You can edit the text before you continue.";
+function stopMic() { if (rec) { rec.onend = null; rec.stop(); rec = null; } $("mic").classList.remove("on"); $("mic").setAttribute("aria-pressed","false"); $("micl").textContent = "🎤 Talk"; }
+$("mic").onclick = () => {
+  if (rec) return stopMic();
+  rec = new SR(); rec.continuous = true; rec.interimResults = true; rec.lang = navigator.language || "en-US";
+  base = $("answer").value ? $("answer").value.replace(/\s*$/, " ") : "";
+  rec.onresult = e => { let fin = "", tmp = ""; for (let i = 0; i < e.results.length; i++) { const t = e.results[i][0].transcript; e.results[i].isFinal ? fin += t : tmp += t; }
+    $("answer").value = base + fin + tmp; spokenNow = true; };
+  rec.onerror = e => { $("e-q").textContent = e.error === "not-allowed" ? "Microphone access was blocked. You can type instead." : "Speech stopped (" + e.error + ")."; stopMic(); };
+  rec.onend = () => stopMic();
+  rec.start(); $("mic").classList.add("on"); $("mic").setAttribute("aria-pressed","true"); $("micl").textContent = "■ Stop";
+};
+
+// uploads: each file goes straight to Trivon's storage with a one-time link
+const files = [], stepFiles = {};    // stepFiles[question index] = [{name, status}]
+function pick(list, step) { [...list].forEach(f => { if (files.length >= 15) return; files.push(f); upload(f, step); }); }
+function showStepFiles(step) {
+  $("qfiles").replaceChildren(...(stepFiles[step] || []).map(x => { const li = document.createElement("li"); li.textContent = "📎 " + x.name + " · " + x.status; return li; }));
+}
+$("attach").onclick = () => $("qfile").click();
+$("qfile").onchange = e => { pick(e.target.files, reviseAt === null ? history.length : reviseAt); e.target.value = ""; };
+async function upload(f, step) {
+  const final = step === -1, rec = {name: f.name, status: "uploading"};
+  const li = document.createElement("li"), n = document.createElement("span"), s = document.createElement("span");
+  const set = t => { rec.status = t; s.textContent = t; if (!final) showStepFiles(step); };
+  if (final) { n.textContent = f.name; li.append(n, s); $("files").append(li); } else { (stepFiles[step] = stepFiles[step] || []).push(rec); }
+  if (f.size > 25 * 1048576) return set("too large (25 MB max)");
+  set("uploading");
+  try {
+    const j = await api({action: "upload", sid, filename: f.name, type: f.type || "application/octet-stream", size: f.size, step});
+    if (j.post) { const fd = new FormData(); Object.entries(j.post.fields).forEach(([k, v]) => fd.append(k, v)); fd.append("file", f);
+      const r = await fetch(j.post.url, {method: "POST", body: fd}); if (!r.ok) throw new Error("upload failed"); }
+    set(ENDPOINT ? "uploaded" : "added (preview)");
+  } catch (e) { set(e.message); }
+}
+const drop = $("drop");
+drop.onclick = () => $("file").click(); drop.onkeydown = e => { if (e.key === "Enter" || e.key === " ") $("file").click(); };
+$("file").onchange = e => { pick(e.target.files, -1); e.target.value = ""; };
+drop.ondragover = e => { e.preventDefault(); drop.classList.add("over"); }; drop.ondragleave = () => drop.classList.remove("over");
+drop.ondrop = e => { e.preventDefault(); drop.classList.remove("over"); pick(e.dataTransfer.files, -1); };
+function review() {
+  const r = $("review"); r.replaceChildren();
+  const head = document.createElement("p"); head.textContent = [company, $("website").value.trim(), business(), new Date().toLocaleDateString()].filter(Boolean).join(" · ");
+  const h = document.createElement("h2"); h.style.fontSize = "22px"; h.textContent = "Your answers"; h.className = "noprint"; r.append(h, head);
+  history.forEach((x, i) => {
+    const q = document.createElement("h3"), a = document.createElement("p"); q.textContent = (i + 1) + ". " + x.q; a.textContent = x.a; r.append(q, a);
+    (stepFiles[i] || []).forEach(f => { const p = document.createElement("p"); p.className = "f"; p.textContent = "📎 " + f.name; r.append(p); });
+  });
+  const fin = [...$("files").children].map(li => li.firstChild.textContent);
+  if (fin.length) { const q = document.createElement("h3"); q.textContent = "Files"; r.append(q); fin.forEach(n => { const p = document.createElement("p"); p.className = "f"; p.textContent = "📎 " + n; r.append(p); }); }
+  const nm = $("name").value.trim(); if (nm) { const p = document.createElement("p"); p.textContent = "Contact: " + nm + " " + $("email").value.trim() + " " + $("phone").value.trim(); r.append(p); }
+}
+document.querySelectorAll("[data-print]").forEach(b => b.onclick = () => { review(); window.print(); });
+$("submit").onclick = () => busy($("submit"), "e-end", async () => {
+  const name = $("name").value.trim(), email = $("email").value.trim();
+  if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) throw new Error("Please add your name and a valid email.");
+  await api({action: "finish", sid, name, email, phone: $("phone").value.trim(), notes: $("notes").value.trim()});
+  show("s-done");
+});
+}
+</script>
+</body>
+</html>

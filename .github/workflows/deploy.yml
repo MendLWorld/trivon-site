@@ -1,0 +1,21 @@
+name: deploy-site
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", "deploy/**", ".github/workflows/deploy.yml"]
+  workflow_dispatch:
+permissions:
+  id-token: write
+  contents: read
+concurrency: deploy-site
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::426941767654:role/trivon-site-deploy
+          aws-region: us-east-1
+      - name: Publish site to S3 and clear the cache
+        run: bash deploy/upload.sh

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free tool: Follow-up tracker starter | Trivon</title>
+<meta name="description" content="A free shared sheet and prompt that lets the AI you already use tell you what's due and draft the reminders. You check them and send.">
+<meta property="og:title" content="Free tool: Follow-up tracker starter">
+<meta property="og:description" content="A sheet and a prompt for the AI you already use. No sign-up.">
+<meta property="og:url" content="https://www.trivon.ai/tools/follow-up-tracker">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FAF7F2'/%3E%3Ccircle cx='32' cy='35' r='16' fill='none' stroke='%232F6F6A' stroke-width='5'/%3E%3Cpath d='M13 14h38M32 14v38' stroke='%231E2A38' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF7F2;--card:#FFFFFF;--soft:#F3EFE7;--ink:#1E2A38;--muted:#5A6472;--teal:#2F6F6A;--teal-d:#245854;--gold:#B07D2B;--line:#E6E0D5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Source Sans 3',system-ui,sans-serif;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--teal)}
+h1,h2{font-family:'Libre Baskerville',Georgia,serif;margin:0;letter-spacing:-.01em}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+nav{border-bottom:1px solid var(--line);background:var(--bg)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1120px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.logo span{font-family:'Libre Baskerville',serif;font-weight:700;font-size:19px;letter-spacing:.12em}
+.btn{display:inline-block;background:var(--teal);color:#fff;font-weight:700;text-decoration:none;border:0;border-radius:10px;padding:12px 20px;font-size:17px;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--teal-d);color:#fff}
+.btn.ghost{background:transparent;color:var(--teal);border:2px solid var(--teal);padding:10px 18px}
+.btn.small{padding:8px 14px;font-size:15px}
+main{padding:56px 0 80px}
+.badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#6E4D16;background:#F6EBD6;border-radius:6px;padding:3px 9px}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.15;margin-top:14px}
+h2{font-size:22px;margin-top:36px}
+p{margin:12px 0 0}
+.lead{font-size:20px;color:var(--muted)}
+ol{padding-left:22px}ol li{margin:6px 0}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.prompt{margin-top:16px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:18px 20px;white-space:pre-wrap;font-size:16px;line-height:1.6}
+.note{background:var(--soft);border-radius:12px;padding:14px 18px;margin-top:22px;font-size:16px}
+.cta{margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+#copyStatus{font-size:15px;color:#1E6B45;margin-left:6px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:15px}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="/" aria-label="Trivon home"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="35" r="17" fill="none" stroke="#2F6F6A" stroke-width="5"/><path d="M12 13h40M32 13v40" stroke="#1E2A38" stroke-width="5" stroke-linecap="round"/></svg><span>TRIVON</span></a>
+  <a class="btn small" href="/#free">All free tools</a>
+</div></nav>
+<main><div class="wrap">
+  <span class="badge">Tool #1</span>
+  <h1>Follow-up tracker starter</h1>
+  <p class="lead">A sheet and a prompt for the AI you already use. No sign-up.</p>
+
+  <h2>What it is</h2>
+  <p>A shared sheet with one row per open request or follow-up: who it's for, what's needed, when it's due, and who owns it. Plus a short prompt you paste into any AI that can read a spreadsheet.</p>
+
+  <h2>How we use it</h2>
+  <p>Every morning, someone asks the AI: "What's due or overdue, and draft the reminders." It reads the sheet, lists what needs attention, and drafts each reminder. A person reads them, fixes anything that's off, and sends them. When something's done, they mark it done.</p>
+
+  <h2>Why it works</h2>
+  <p>Follow-ups don't slip because people don't care. They slip because nobody has time to remember them all. The sheet remembers, the AI drafts, and a person stays in charge.</p>
+
+  <h2>Get started</h2>
+  <ol>
+    <li>Download the sheet. It opens in Excel or Google Sheets.</li>
+    <li>Add your open follow-ups, one per row.</li>
+    <li>Paste the prompt into the AI you already use, with the sheet attached or shared.</li>
+  </ol>
+  <div class="row">
+    <a class="btn" href="/tools/follow-up-tracker.xlsx" download>Download the sheet</a>
+    <button class="btn ghost" type="button" id="copyBtn">Copy the prompt</button><span id="copyStatus" role="status" aria-live="polite"></span>
+  </div>
+
+  <h2>The prompt</h2>
+  <div class="prompt" id="promptText">You're helping me keep follow-ups from slipping. The sheet I've shared has one open follow-up per row, with these columns: Who, What's needed, Due date, Owner, Status, Last contact, Notes.
+
+Today is [today's date].
+
+1. List every row that isn't marked Done and is due today or earlier, oldest first. Then list what's due in the next 7 days.
+2. For each item that's due or overdue, draft a short, friendly reminder to the person in the Who column. Use only the facts in the sheet. If something you need is missing, say what's missing instead of guessing.
+3. Don't send anything. I'll check the drafts and send them myself.</div>
+
+  <p class="note">Please leave out anything sensitive, like patient details, passwords or ID numbers, before you share a sheet with an AI.</p>
+
+  <div class="cta">
+    <p style="margin:0">Want it tied into your email and other systems so the rows fill themselves? That's the kind of thing we set up.</p>
+    <div class="row" style="margin-top:14px"><a class="btn" href="/intake">Tell us what you need</a></div>
+  </div>
+</div></main>
+<footer><div class="wrap">© 2026 Trivon.ai · <a href="mailto:info@trivon.ai">info@trivon.ai</a></div></footer>
+<script>
+document.getElementById('copyBtn').addEventListener('click',async()=>{
+  const t=document.getElementById('promptText').textContent,s=document.getElementById('copyStatus');
+  try{await navigator.clipboard.writeText(t);s.textContent='Copied.';}
+  catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById('promptText'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);s.textContent='Selected. Press Ctrl+C or Cmd+C to copy.';}
+});
+</script>
+</body>
+</html>
