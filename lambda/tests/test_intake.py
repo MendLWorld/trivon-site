@@ -103,7 +103,7 @@ print("26 planner told ->", "Kind of business: Real estate or property" in us, "
 print("27 no dropdowns still works ->", I.handle({"action": "start", "company": "Old Form"}, a)[0], "clients or customers" in I.ask(I.GOALS[2][3], {"company": "x"}))
 # 28. page and server share the same questions
 import re as _re
-html = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "intake.html")).read()
+html = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "site", "intake.html")).read()
 js = json.loads(_re.search(r"const GOALS = (\[.*?\]);\n", html, _re.S).group(1))
 opts = _re.findall(r"<option>([^<]+)</option>", html)
 print("28 page matches server ->", [g["q"] for g in js] == [g[3] for g in I.GOALS], opts == I.INDUSTRIES + I.EARNS)

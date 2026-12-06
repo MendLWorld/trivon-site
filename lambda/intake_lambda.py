@@ -99,7 +99,7 @@ GOALS = [
     ("goal_90", "What success looks like in 90 days", True, "If this works, what's different 90 days from now?"),
     ("data_rules", "Data rules: what can and cannot leave the company", False, "Is there anything about your data we must handle carefully, like personal details, pricing or contracts?"),
     ("timeline", "Timeline and urgency", True, "How soon do you want something running?"),
-    ("budget", "Budget range", False, "Setup projects start at $5,000. Does that fit, or is your budget different?"),
+    ("budget", "Budget range", False, "Projects start at $2,500. Does that fit, or is your budget different?"),
     ("decision_maker", "Who decides and who would use it", True, "Who makes the call on this, and who would use it every day?"),
     ("demo_wish", "The one thing they want to see in a demo", True, "If we showed you one thing working on your own kind of work, what should it be?"),
 ]
