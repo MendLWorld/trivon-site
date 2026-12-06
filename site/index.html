@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trivon: Your people. Their AI. One connected business.</title>
-<meta name="description" content="Operations people sharing what works. We connect the email, files and software you already use, so your people stay in charge and the AI does the digging, drafting and chasing. Free tools included.">
-<meta property="og:title" content="Trivon: Your people. Their AI. One connected business.">
+<title>Trivon: Make AI work for your business.</title>
+<meta name="description" content="Connect your people, your software and your AI. Get more done with what you already have. Free tools to start, hands-on help when you want it.">
+<meta property="og:title" content="Trivon: Make AI work for your business.">
 <meta property="og:description" content="Operations people sharing what works. Free tools, and hands-on help when you want it.">
 <meta property="og:url" content="https://www.trivon.ai/">
 <meta property="og:type" content="website">
@@ -213,6 +213,10 @@ textarea{min-height:120px;resize:vertical}
 .legal h2{font-size:22px}.legal p{color:var(--muted);max-width:820px;font-size:16px}
 footer{border-top:1px solid var(--line);padding:30px 0 100px;color:var(--muted);font-size:15px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.hero p.strong{font-size:clamp(21px,2.4vw,26px);font-weight:700;color:var(--ink);max-width:760px;margin:22px 0 0;line-height:1.4}
+.hero p.small{font-size:17px;margin-top:14px}
+h3.subh{font-size:24px;margin-top:46px}
+.about .rules p{font-size:16px}
 </style>
 </head>
 <body>
@@ -224,21 +228,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <span>TRIVON</span>
     </a>
     <div class="navlinks">
-      <a class="sec" href="#ideas">What we do</a>
-      <a class="sec" href="#free">Free tools</a>
+      <a class="sec" href="#ideas">What we fix</a>
+      <a class="sec" href="#demos">What you get</a>
       <a class="sec" href="#how">How it works</a>
-      <a class="sec" href="#industries">Industries</a>
+      <a class="sec" href="#free">Free tools</a>
       <a class="sec" href="#about">About</a>
       <a class="sec" href="#contact">Contact</a>
       <button class="menubtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
       <a class="btn small" href="/intake">Tell us<span class="long"> what you need</span></a>
     </div>
     <div class="menu" id="menu">
-      <a href="#ideas">What we do</a>
-      <a href="#free">Free tools</a>
+      <a href="#ideas">What we fix</a>
+      <a href="#demos">What you get</a>
+      <a href="#industries">Your kind of business</a>
       <a href="#how">How it works</a>
-      <a href="#industries">Industries</a>
+      <a href="#free">Free tools</a>
       <a href="#about">About</a>
+      <a href="#faq">Questions</a>
       <a href="#contact">Contact</a>
     </div>
   </div>
@@ -246,122 +252,46 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <header class="hero" id="top">
   <div class="wrap">
-    <h1>Your people. Their AI. <span class="accent">One connected business.</span></h1>
-    <p class="body">We're operations people. We use AI every day to run a real company, and we help other teams do the same. Your people stay in charge. The AI does the digging, the drafting and the chasing.</p>
-    <p class="body" style="margin-top:12px">We connect the email, files and software you already use, so everyone can see where things stand and routine work stops piling up.</p>
+    <h1>Make AI work for <span class="accent">your business.</span></h1>
+    <p class="strong">Connect your people, your software and your AI. Get more done with what you already have.</p>
+    <p class="body">We connect your email, spreadsheets, accounting, inventory and everyday business tools to the AI you prefer. Less manual work, better access to information and fewer things falling through the cracks.</p>
+    <p class="body small">We're operations people. We built this for our own business first. Now we're helping others do the same.</p>
     <div class="cta-row">
       <a class="btn" href="/intake">Tell us what you need</a>
-      <a class="btn ghost" href="#free">Browse the free tools</a>
-    </div>
-    <a class="freebar" href="#free"><b>Tool #1</b> Follow-up tracker starter: a sheet and a prompt for the AI you already use →</a>
-    <div class="hooks">
-      <div class="hook"><h3>See where things stand</h3><p>Cash, open work and what's overdue, in one view that stays current.</p></div>
-      <div class="hook"><h3>Ask and get an answer</h3><p>Ask in plain words. The answer comes from your own records, with the source attached.</p></div>
-      <div class="hook"><h3>Replies, ready to go</h3><p>Requests get logged and routed, and a reply is drafted from your records for someone to check and send.</p></div>
-      <div class="hook"><h3>Follow-ups that don't slip</h3><p>Reminders, renewals and chasers drafted on time, so nothing waits on someone's memory.</p></div>
+      <a class="btn ghost" href="#free">Explore our free tools</a>
     </div>
   </div>
 </header>
 
-<section id="demos">
-  <div class="wrap">
-    <div class="eyebrow">Sample dashboards</div>
-    <h2>Everything in one place, with the next step ready for your OK.</h2>
-    <p class="lede">Four made-up companies, so the numbers are invented and your results will differ.</p>
-    <div class="tabs" role="tablist" id="demoTabs"></div>
-    <div class="dash" id="demo" role="tabpanel" aria-live="polite">
-      <ul class="nojs">
-        <li><b>Real estate.</b> A property manager sees open repairs, rent collected, leases coming up, and what to approve next.</li>
-        <li><b>E-commerce.</b> A store owner sees real profit per order after fees and ads, and which ads lose money.</li>
-        <li><b>Wholesale.</b> A distributor sees POs pulled from email, which ones need a person, stock shortfalls and past-due accounts.</li>
-        <li><b>Logistics.</b> A freight broker sees late loads, quotes waiting, and missing PODs holding up invoices.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="think">
-  <div class="wrap">
-    <div class="eyebrow">How we think about AI</div>
-    <h2>A good tool in good hands.</h2>
-    <p class="lede">AI is a tool, like a sharp assistant or a good spreadsheet. It should make your people better at their work, not stand in for their judgment. Everything we build follows three rules:</p>
-    <div class="rules">
-      <div class="rule"><h3>People decide.</h3><p>The AI drafts and prepares. A person approves anything that matters, and anything routine runs only under rules you set.</p></div>
-      <div class="rule"><h3>Show the source.</h3><p>Answers point back to the record they came from, so anyone can check.</p></div>
-      <div class="rule"><h3>Keep a record.</h3><p>Every action taken through the system is logged with who, when and why.</p></div>
-    </div>
-    <p class="onemore">One more thing: sometimes the best answer is AI. Sometimes it's a better process, a spreadsheet or a simple automation. We start with what works, not with what we'd like to sell.</p>
-  </div>
-</section>
-
-<section id="team">
-  <div class="wrap">
-    <div class="eyebrow">For your team</div>
-    <h2>What changes for the people doing the work.</h2>
-    <p class="lede">We start with the tools your team already knows, and add new ones only where they help. People ask in the email or team chat they already use, and we train everyone so they get the most out of it.</p>
-    <table class="ba">
-      <thead><tr><th scope="col">Role</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
-      <tbody>
-        <tr><td>Owner</td><td>Numbers arrive at month-end.</td><td>One screen each morning shows what's stuck and what needs your OK.</td></tr>
-        <tr><td>Office manager or front desk</td><td>Hours go to retyping, chasing and reminding.</td><td>Requests are logged and routed, and reminders are drafted.</td></tr>
-        <tr><td>Sales and customer service</td><td>The reply waits while someone hunts for the answer.</td><td>A drafted reply arrives with the facts attached.</td></tr>
-        <tr><td>Bookkeeping and finance</td><td>Invoices and payments get matched by hand.</td><td>Matches, past-dues and statements are drafted for review.</td></tr>
-        <tr><td>Operations</td><td>Stock, orders and shipments live in five places.</td><td>One view shows what's late and who owns it.</td></tr>
-        <tr><td>Everyone</td><td>The answer lives in one person's head or inbox.</td><td>Anyone can ask and get it from the shared record.</td></tr>
-      </tbody>
-    </table>
-
-    <div class="solo">
-      <h3>Just you?</h3>
-      <p>Running a business on your own often means being the salesperson, the office manager, customer service and the decision-maker all at once. We connect your email, files and software, and set you up to work from one window with the AI you like. Everything runs on your own accounts. You don't need a big team to work like an organized company.</p>
-    </div>
-
-    <h3 class="faqh">Common questions</h3>
-    <div class="faq">
-      <details open><summary>Will this replace anyone?</summary><p>It's built to take the busywork, not the people. People still make the decisions and talk to your customers. Most teams put the time back into the work they were hired to do.</p></details>
-      <details open><summary>What if the AI gets something wrong?</summary><p>Anything going to a customer or moving money waits for a person to approve it. The one exception is routine answers you've chosen to let it send on its own, and you can turn that off any time. Every action is logged.</p></details>
-      <details open><summary>Where does our data live?</summary><p>Your business records stay in your own accounts, and each person sees what their role allows. We connect through each tool's official connections, and you can take our access back at any time.</p></details>
-      <details><summary>Does anyone else see it?</summary><p>The AI and software services you connect handle data under their own terms. Files you attach to our questionnaire are stored encrypted in Trivon's private storage, and only the Trivon team can see them.</p></details>
-      <details><summary>Does the AI learn from our data?</summary><p>That depends on the AI plan you use. We check it with you and choose plans and settings that keep your business data out of training.</p></details>
-      <details><summary>Our people already use their own AI. Is that a problem?</summary><p>It's common, and it's usually where the good ideas are. The risk is company information ending up in personal accounts nobody can see. Everyone can keep the AI they like, as long as it supports connecting to outside tools. We help you agree which tools are fine, connect them to the shared records, and set a short, plain policy. Anything that runs on its own runs on company accounts, not one person's.</p></details>
-      <details><summary>Do we have to learn new software?</summary><p>Not much. Your team keeps using email, chat and spreadsheets, and adds one dashboard, and a task tool if you want one. We train everyone when we hand it over.</p></details>
-      <details><summary>What do you need from us?</summary><p>Someone who can set up access to your systems, an hour or two for a first walkthrough, and a person to approve what goes out. Wherever a tool allows it, you give us access through its own sharing settings, like adding us as a user or approving a connection, instead of sharing passwords. You can take it back any time.</p></details>
-      <details><summary>Will we have to pay for other software?</summary><p>Sometimes. See "Other costs" under <a href="#how">pricing</a>. You'll see every added cost before anything starts.</p></details>
-      <details><summary>Can we use this without sharing anything sensitive?</summary><p>Yes. Tell us what's off limits, and we'll build around it. We confirm privacy requirements with you before we touch anything personal.</p></details>
-      <details><summary>What happens after we talk?</summary><p>You get a short written proposal: what we'd set up first, the price and the timing. There's no commitment until you agree to it.</p></details>
-    </div>
-  </div>
-</section>
-
 <section id="ideas">
   <div class="wrap">
-    <div class="eyebrow">Ideas to start from</div>
-    <h2>Pick what sounds useful. Add your own. We'll take it from there.</h2>
-    <p class="lede">Tap any idea to add it to your list, then send it. We'll start the conversation from what you picked.</p>
+    <div class="eyebrow">Sound familiar?</div>
+    <h2>Pick what's slowing you down.</h2>
+    <p class="lede">Tap anything that sounds like your week, add your own, and send us your list. We'll start from there.</p>
 
-    <div class="group"><h3>Bring your business together</h3>
+    <div class="group"><h3>Nothing connects</h3>
       <div class="ideas">
-        <button type="button" class="idea" data-id="everyones-ai" aria-pressed="false"><b>Everyone's AI, working together</b><span class="t">Your people may already use ChatGPT, Claude, Gemini or Grok, each on their own with different information. Let everyone keep the one they like. We point them all at the same company records and procedures, so everyone works from the same facts and less company information lives in personal accounts. One person starts a task, another picks it up, and the company keeps the record.</span><span class="pick">+ Add to my list</span></button>
-        <button type="button" class="idea" data-id="company-agents" aria-pressed="false"><b>Agents that belong to the company</b><span class="t">An AI agent is a helper that does a routine job on its own: sorting email, collecting information, preparing reports, drafting replies, tracking follow-ups. We set these up on company accounts with their own approved permissions, not on one person's login, so routine work doesn't stop when someone takes a vacation or moves on. They follow your rules, and a person approves what matters.</span><span class="pick">+ Add to my list</span></button>
-        <button type="button" class="idea" data-id="tasks" aria-pressed="false"><b>Tasks that don't get lost</b><span class="t">Requests from email and chat become tasks with an owner and a due date, in a task tool that connects with the rest of your systems. If yours doesn't, we'll help you pick one that does. The AI can create, assign and update tasks. People do the work.</span><span class="pick">+ Add to my list</span></button>
-        <button type="button" class="idea" data-id="write-it-down" aria-pressed="false"><b>Write it down once</b><span class="t">Procedures and a communication style sheet, so your team and the AI work the same way and sound the same. A professional editor reviews what matters. The business leans less on any one person.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="everyones-ai" aria-pressed="false"><b>Everyone uses a different AI, and nothing adds up.</b><span class="t">Keep the ChatGPT, Claude, Gemini or Grok your people like. We connect them to the same company records, so everyone works from the same facts. One person starts a task, another picks it up.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="company-agents" aria-pressed="false"><b>Routine work stops when someone's out.</b><span class="t">AI agents that belong to the company sort email, pull reports, draft routine replies and track follow-ups, on company accounts with their own permissions. A person approves what matters.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="tasks" aria-pressed="false"><b>Tasks live in inboxes and chats.</b><span class="t">Requests become tasks with an owner and a due date, in a task tool that connects to everything else. The AI creates and updates them. People do the work.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="write-it-down" aria-pressed="false"><b>It all lives in one person's head.</b><span class="t">Written procedures and a style sheet, so your team and the AI work the same way and sound the same. A professional editor reviews what matters.</span><span class="pick">+ Add to my list</span></button>
       </div>
     </div>
 
-    <div class="group"><h3>Make everyday work easier</h3>
+    <div class="group"><h3>The day gets eaten</h3>
       <div class="ideas">
-        <button type="button" class="idea" data-id="customers-faster" aria-pressed="false"><b>Answer customers faster</b><span class="t">Slow service usually isn't a caring problem. It's a digging problem: order status, account history, the last email, the right policy. The AI pulls the facts together and drafts the reply, so your team answers in minutes. For routine questions you choose, it can reply on its own.</span><span class="pick">+ Add to my list</span></button>
-        <button type="button" class="idea" data-id="follow-ups" aria-pressed="false"><b>Never miss a follow-up</b><span class="t">Reminders, renewals, overdue notices and thank-yous, drafted in your voice and ready on schedule for your team to send.</span><span class="pick">+ Add to my list</span></button>
-        <button type="button" class="idea" data-id="money" aria-pressed="false"><b>Know where the money goes</b><span class="t">Profit by product, customer and channel, pulled from your bank, payment, store and accounting systems. See what each ad or promotion actually earns.</span><span class="pick">+ Add to my list</span></button>
-        <button type="button" class="idea" data-id="paperwork" aria-pressed="false"><b>Get through the paperwork</b><span class="t">Orders, invoices, shipping documents and reports are read from email and drafted in your system. Nothing is entered or sent until a person approves it. Your inbox gets the same help each morning: real requests routed, pitches filed, and a short note on what matters.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="customers-faster" aria-pressed="false"><b>Customers wait while someone digs for the answer.</b><span class="t">The AI pulls the order status, history and right policy, and drafts the reply in minutes. Routine questions you choose can go out on their own.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="follow-ups" aria-pressed="false"><b>Follow-ups fall through the cracks.</b><span class="t">Reminders, renewals, overdue notices and thank-yous, drafted in your voice and ready on schedule for your team to send.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="money" aria-pressed="false"><b>You see the real numbers too late.</b><span class="t">Profit by product, customer and channel, pulled from your bank, payment, store and accounting systems. See what each ad or promotion actually earns.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="paperwork" aria-pressed="false"><b>Paperwork gets typed in by hand.</b><span class="t">Orders, invoices and shipping documents are read from email and drafted in your system. Nothing goes in until a person approves it.</span><span class="pick">+ Add to my list</span></button>
       </div>
     </div>
 
-    <div class="group"><h3>Run a stronger business</h3>
+    <div class="group"><h3>Running the business</h3>
       <div class="ideas">
-        <button type="button" class="idea" data-id="records" aria-pressed="false"><b>Records ready when someone asks</b><span class="t">Logs and checklists are kept as the work happens, so an inspection, audit or tough question doesn't turn into a scramble.</span><span class="pick">+ Add to my list</span></button>
-        <button type="button" class="idea" data-id="big-calls" aria-pressed="false"><b>Make the big calls with the facts</b><span class="t">For a price change, a new supplier, a hire or a lease, we gather the facts and their sources, flag any number nobody can back up, and lay out the tradeoffs. You get a record of what was known and who decided. It advises. You decide.</span><span class="pick">+ Add to my list</span></button>
-        <button type="button" class="idea" data-id="fresh-look" aria-pressed="false"><b>A fresh look at how you work now</b><span class="t">Whatever you bring us in for, we'll also tell you what we notice along the way. No pitch. You decide what's worth acting on.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="records" aria-pressed="false"><b>An audit or a tough question means a scramble.</b><span class="t">Logs and checklists are kept as the work happens, so the records are ready when someone asks.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="big-calls" aria-pressed="false"><b>Big decisions get made on gut.</b><span class="t">We gather the facts and their sources, flag any number nobody can back up, and lay out the tradeoffs. You get a record of what was known and who decided.</span><span class="pick">+ Add to my list</span></button>
+        <button type="button" class="idea" data-id="fresh-look" aria-pressed="false"><b>Something's off, but you can't say what.</b><span class="t">Whatever you bring us in for, we'll also tell you what we notice along the way. No pitch. You decide what's worth acting on.</span><span class="pick">+ Add to my list</span></button>
       </div>
       <div class="other">
         <label for="ideaOther">Something else?</label>
@@ -373,16 +303,101 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
+<section id="demos">
+  <div class="wrap">
+    <div class="eyebrow">What you get</div>
+    <h2>One place to see it all, with the next step ready for your OK.</h2>
+    <p class="lede">Four made-up companies, so the numbers are invented and your results will differ.</p>
+    <div class="tabs" role="tablist" id="demoTabs"></div>
+    <div class="dash" id="demo" role="tabpanel" aria-live="polite">
+      <ul class="nojs">
+        <li><b>Real estate.</b> A property manager sees open repairs, rent collected, leases coming up, and what to approve next.</li>
+        <li><b>E-commerce.</b> A store owner sees real profit per order after fees and ads, and which ads lose money.</li>
+        <li><b>Wholesale.</b> A distributor sees POs pulled from email, which ones need a person, stock shortfalls and past-due accounts.</li>
+        <li><b>Logistics.</b> A freight broker sees late loads, quotes waiting, and missing PODs holding up invoices.</li>
+      </ul>
+    </div>
+
+    <h3 class="subh">What changes for your people</h3>
+    <table class="ba">
+      <thead><tr><th scope="col">Who</th><th scope="col">Today</th><th scope="col">With this in place</th></tr></thead>
+      <tbody>
+        <tr><td>You, the owner</td><td>Numbers arrive at month-end.</td><td>One screen each morning shows what's stuck and what needs your OK.</td></tr>
+        <tr><td>Office and front desk</td><td>Hours go to retyping, chasing and reminding.</td><td>Requests are logged and routed, and reminders are drafted.</td></tr>
+        <tr><td>Sales and customer service</td><td>The reply waits while someone hunts for the answer.</td><td>A drafted reply arrives with the facts attached.</td></tr>
+        <tr><td>Bookkeeping</td><td>Invoices and payments get matched by hand.</td><td>Matches, past-dues and statements are drafted for review.</td></tr>
+        <tr><td>Operations</td><td>Stock, orders and shipments live in five places.</td><td>One view shows what's late and who owns it.</td></tr>
+      </tbody>
+    </table>
+
+    <div class="solo">
+      <h3>Just you?</h3>
+      <p>Running a business on your own means being the salesperson, the office manager, customer service and the decision-maker all at once. We connect your email, files and software so you work from one window with the AI you like. You don't need a big team to work like an organized company.</p>
+    </div>
+  </div>
+</section>
+
+<section id="industries">
+  <div class="wrap">
+    <div class="eyebrow">Your kind of business</div>
+    <h2>Here's where businesses like yours usually start.</h2>
+    <div class="inds">
+      <details open><summary>Wholesale and distribution</summary><q>POs come in by email and someone types them in by hand.</q><ul><li>Customer POs read from email and drafted as orders for your approval</li><li>Order status and backorder alerts sent to the right person</li><li>Retailer compliance documents drafted to match each retailer's rules, then checked by a person</li></ul></details>
+      <details><summary>Manufacturing and CPG</summary><q>Lots, inventory and paperwork live in five different places.</q><ul><li>Inventory, lots and expiry dates kept in sync across systems</li><li>Pallet labels, packing slips and retailer forms made from one source</li><li>Supplier invoices read and matched to POs</li></ul></details>
+      <details><summary>Logistics and freight</summary><q>Half the day is chasing BOLs, PODs and pickup times.</q><ul><li>Shipments, BOLs and appointments tracked in one place</li><li>Carrier emails turned into status updates</li><li>A morning summary of what's late and who owns it</li></ul></details>
+      <details><summary>E-commerce and DTC brands</summary><q>I don't know my real profit per order until the accountant tells me.</q><ul><li>Daily sales from every store and marketplace, with fees, cost and profit per order</li><li>Ad spend against revenue by channel, so you can see where money leaks</li><li>Support emails sorted, with replies drafted in your brand voice</li></ul></details>
+      <details><summary>Real estate and property management</summary><q>Tenant requests, vendors and leases are scattered across inboxes.</q><ul><li>Maintenance requests logged, assigned and tracked</li><li>Lease dates, renewals and rent status at a glance</li><li>Owner reports ready each month</li></ul></details>
+      <details><summary>Construction and trades</summary><q>By the time we see job costs, the job is over.</q><ul><li>Job costs and change orders tracked as they happen</li><li>Quotes and proposals drafted from past jobs</li><li>Crew and site updates collected from the field</li></ul></details>
+      <details><summary>Accounting and bookkeeping firms</summary><q>Clients send documents everywhere except where we need them.</q><ul><li>Client documents collected, named and filed</li><li>Month-end checklists that track themselves</li><li>Client follow-ups drafted and ready to send</li></ul></details>
+      <details><summary>Law firms and professional services</summary><q>Intake, deadlines and billing all depend on someone remembering.</q><ul><li>New inquiries captured and routed quickly</li><li>Deadlines and matter status in one view</li><li>Letters and emails drafted from your templates</li><li>We confirm confidentiality requirements with you before we touch any client files</li></ul></details>
+      <details><summary>Medical, dental and clinic offices</summary><q>The front desk is buried in calls, forms and follow-ups.</q><ul><li>Appointment reminders and intake paperwork tracked so nothing slips</li><li>Billing and insurance follow-ups tracked until they're closed</li><li>Office admin only. We confirm privacy requirements with you before we touch any patient information.</li></ul></details>
+      <details><summary>Nonprofits and schools</summary><q>We're stretched thin, and every funder report starts from scratch.</q><ul><li>Grant deadlines and reporting requirements tracked in one place</li><li>Donor, member and family emails sorted, with thank-yous and replies drafted</li><li>Program numbers pulled together for board and funder reports</li></ul></details>
+      <details><summary>Agencies and service businesses</summary><q>Everyone has their own AI, and every client deliverable looks different.</q><ul><li>One shared AI setup with your procedures and style sheet built in</li><li>Client reports drafted for your review</li><li>Proposals and follow-ups drafted the same day</li></ul></details>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="eyebrow">How it works</div>
+    <h2>We set it up with you. Your team runs it.</h2>
+    <div class="steps">
+      <div class="step"><h3>Tell us what you need</h3><p>A few minutes of questions, by voice or typing. Or <a href="#contact">ask for a call</a>.</p></div>
+      <div class="step"><h3>A fresh look and a demo</h3><p>We show you what this looks like on your kind of work and agree what to set up first.</p></div>
+      <div class="step"><h3>Build</h3><p>We set it up in your accounts and test it on your real data.</p></div>
+      <div class="step"><h3>Handover</h3><p>Hands-on training, written procedures and a style sheet. Your team takes it from here.</p></div>
+      <div class="step"><h3>Support</h3><p>As much or as little as you want.</p></div>
+    </div>
+    <p class="works"><b>Works with the tools you have.</b> We start with the software your team already knows, and it moves with you if you switch AI tools.</p>
+    <div class="split">
+      <div class="panel">
+        <h3>Your data stays yours</h3>
+        <ul>
+          <li>Built in your own accounts, never ours</li>
+          <li>Your people approve what matters</li>
+          <li>Every action taken through the system is logged</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Projects from</h3>
+        <div class="price">$2,500</div>
+        <p>The final price depends on what we agree to set up, and you get it in writing before anything starts. Ongoing support is optional, and the first call is free.</p>
+        <p><b style="color:var(--ink)">Other costs.</b> Some setups need a subscription or plan upgrade, like an AI plan or a higher tier of a tool. We list every one before you agree, and look for the low-cost option first.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="free">
   <div class="wrap">
     <div class="eyebrow">Free tools and notes</div>
     <h2>Doing it yourself? Good. Start here.</h2>
-    <p class="lede">Plenty of teams can set this up on their own, and we're happy to help them get going. Every week or two we share a free tool from our own work, with a short note on how we use it. Take what's useful. If you'd rather have a hand, <a href="/intake">tell us what you need</a>.</p>
+    <p class="lede">Plenty of teams can set this up on their own. Every week or two we share a tool from our own work, with a short note on how we use it. Take what's useful. If you'd rather have a hand, <a href="/intake">tell us what you need</a>.</p>
     <div class="tool">
       <div>
         <span class="badge">Tool #1</span>
         <h3>Follow-up tracker starter</h3>
-        <p>A shared sheet for open requests and follow-ups, with a ready-made prompt for any AI that can read a spreadsheet. It tells you what's due and drafts the reminders. You check them and send. It's the simplest version of how we work.</p>
+        <p>A shared sheet for open requests and follow-ups, with a ready-made prompt for any AI that can read a spreadsheet. It tells you what's due and drafts the reminders. You check them and send.</p>
         <div class="links">
           <a class="btn" href="/tools/follow-up-tracker">Read the note</a>
           <a class="btn ghost" href="/tools/follow-up-tracker.xlsx" download>Download the sheet</a>
@@ -402,50 +417,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section id="how">
-  <div class="wrap">
-    <div class="eyebrow">How it works</div>
-    <h2>We set it up together. Your team runs it.</h2>
-    <div class="steps">
-      <div class="step"><h3>A few minutes of questions</h3><p>By voice or typing. Or <a href="#contact">ask for a call</a> instead.</p></div>
-      <div class="step"><h3>A fresh look and a demo</h3><p>We show you what this could look like on your kind of work, point out anything we noticed, and decide together what to set up first.</p></div>
-      <div class="step"><h3>Build</h3><p>We set it up and test it on your real data.</p></div>
-      <div class="step"><h3>Handover</h3><p>Hands-on training for your team, written procedures and a communication style sheet. Then your team takes it from here.</p></div>
-      <div class="step"><h3>Support</h3><p>As much or as little as you want.</p></div>
-    </div>
-    <p class="works"><b>Works with the tools you have.</b> We connect to the software you already use, and we start with the tools your team knows. It's built to move with you if you switch AI tools.</p>
-    <div class="split">
-      <div class="panel">
-        <h3>Your data stays yours</h3>
-        <ul>
-          <li>Built in your own accounts, never ours</li>
-          <li>Your people approve what matters</li>
-          <li>Every action taken through the system is logged</li>
-        </ul>
-      </div>
-      <div class="panel">
-        <h3>Projects from</h3>
-        <div class="price">$2,500</div>
-        <p>The final price depends on what we agree to set up, and you get it in writing before anything starts. Ongoing support is optional, and the first call is free.</p>
-        <p><b style="color:var(--ink)">Other costs.</b> Besides our fee, some setups need a subscription or plan upgrade, like an AI plan, or a higher tier of a tool that allows outside connections. We list every one in the proposal before you agree, and we look for the low-cost or low-tech option first.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section id="examples">
   <div class="wrap">
     <div class="eyebrow">Examples</div>
-    <h2>Where the hours go, and what changes.</h2>
-    <p class="lede">These are illustrations: one made-up company and three scenarios built on published research. None is a client story. We keep our own company's numbers private.</p>
+    <h2>Where the hours go.</h2>
+    <p class="lede">Illustrations: one made-up company and three scenarios built on published research. None is a client story. We keep our own company's numbers private.</p>
     <div class="studies">
       <article class="study">
         <div class="kind">Made-up example</div>
         <h3>Specialty food manufacturer</h3>
-        <p class="note">An invented company, to show how this works.</p>
         <dl>
-          <dt>Before</dt><dd>Several shared inboxes, inventory tracked in more than one place, retailer paperwork done by hand, and monthly numbers that arrive weeks late.</dd>
-          <dt>What we'd set up</dt><dd>Every company email logged and sorted, one view across its two plants, landed cost per product, and retailer pallet labels and packing slips made from one source.</dd>
+          <dt>Before</dt><dd>Several shared inboxes, inventory in more than one place, retailer paperwork by hand, and monthly numbers that arrive weeks late.</dd>
+          <dt>What we'd set up</dt><dd>Every company email logged and sorted, one view across its two plants, landed cost per product, and retailer labels and packing slips from one source.</dd>
           <dt>The goal</dt><dd>Hours of retyping back every week, and the month's numbers ready while they still matter.</dd>
         </dl>
       </article>
@@ -454,7 +437,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <h3>Wholesale distributor</h3>
         <dl>
           <dt>The problem</dt><dd>Customer POs arrive as PDFs by email and get retyped into the order system. In a 2025 survey, 88% of B2B companies said manual work grows as orders get more complex.</dd>
-          <dt>What we'd set up</dt><dd>POs read from the inbox and drafted as orders. Anything with a mismatched price or item gets flagged for a person to check.</dd>
+          <dt>What we'd set up</dt><dd>POs read from the inbox and drafted as orders. Mismatched prices or items get flagged for a person to check.</dd>
           <dt>The goal</dt><dd>Orders in minutes instead of hours, fewer typos, and more staff time for customers.</dd>
         </dl>
         <div class="src">Source: Forrester Consulting for Sana Commerce, via <a href="https://itbrief.co.uk/story/b2b-suppliers-still-stuck-with-manual-order-processing" rel="noopener" target="_blank">IT Brief</a></div>
@@ -483,33 +466,38 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section id="industries">
-  <div class="wrap">
-    <div class="eyebrow">Industries</div>
-    <h2>What it looks like in your line of work.</h2>
-    <p class="lede">Every company is different. Here's where we usually start. Sound familiar?</p>
-    <div class="inds">
-      <details open><summary>Wholesale and distribution</summary><q>POs come in by email and someone types them in by hand.</q><ul><li>Customer POs read from email and drafted as orders for your approval</li><li>Order status and backorder alerts sent to the right person</li><li>Retailer compliance documents drafted to match each retailer's rules, then checked by a person</li></ul></details>
-      <details><summary>Manufacturing and CPG</summary><q>Lots, inventory and paperwork live in five different places.</q><ul><li>Inventory, lots and expiry dates kept in sync across systems</li><li>Pallet labels, packing slips and retailer forms made from one source</li><li>Supplier invoices read and matched to POs</li></ul></details>
-      <details><summary>Logistics and freight</summary><q>Half the day is chasing BOLs, PODs and pickup times.</q><ul><li>Shipments, BOLs and appointments tracked in one place</li><li>Carrier emails turned into status updates</li><li>A morning summary of what's late and who owns it</li></ul></details>
-      <details><summary>E-commerce and DTC brands</summary><q>I don't know my real profit per order until the accountant tells me.</q><ul><li>Daily sales from every store and marketplace, with fees, cost and profit per order</li><li>Ad spend against revenue by channel, so you can see where money leaks</li><li>Support emails sorted, with replies drafted in your brand voice</li></ul></details>
-      <details><summary>Real estate and property management</summary><q>Tenant requests, vendors and leases are scattered across inboxes.</q><ul><li>Maintenance requests logged, assigned and tracked</li><li>Lease dates, renewals and rent status at a glance</li><li>Owner reports ready each month</li></ul></details>
-      <details><summary>Construction and trades</summary><q>By the time we see job costs, the job is over.</q><ul><li>Job costs and change orders tracked as they happen</li><li>Quotes and proposals drafted from past jobs</li><li>Crew and site updates collected from the field</li></ul></details>
-      <details><summary>Accounting and bookkeeping firms</summary><q>Clients send documents everywhere except where we need them.</q><ul><li>Client documents collected, named and filed</li><li>Month-end checklists that track themselves</li><li>Client follow-ups drafted and ready to send</li></ul></details>
-      <details><summary>Law firms and professional services</summary><q>Intake, deadlines and billing all depend on someone remembering.</q><ul><li>New inquiries captured and routed quickly</li><li>Deadlines and matter status in one view</li><li>Letters and emails drafted from your templates</li><li>We confirm confidentiality requirements with you before we touch any client files</li></ul></details>
-      <details><summary>Medical, dental and clinic offices</summary><q>The front desk is buried in calls, forms and follow-ups.</q><ul><li>Appointment reminders and intake paperwork tracked so nothing slips</li><li>Billing and insurance follow-ups tracked until they're closed</li><li>Office admin only. We confirm privacy requirements with you before we touch any patient information.</li></ul></details>
-      <details><summary>Nonprofits and schools</summary><q>We're stretched thin, and every funder report starts from scratch.</q><ul><li>Grant deadlines and reporting requirements tracked in one place</li><li>Donor, member and family emails sorted, with thank-yous and replies drafted</li><li>Program numbers pulled together for board and funder reports</li></ul></details>
-      <details><summary>Agencies and service businesses</summary><q>Everyone has their own AI, and every client deliverable looks different.</q><ul><li>One shared AI setup with your procedures and style sheet built in</li><li>Client reports drafted for your review</li><li>Proposals and follow-ups drafted the same day</li></ul></details>
-    </div>
-  </div>
-</section>
-
 <section id="about" class="about">
   <div class="wrap">
     <div class="eyebrow">Who we are</div>
     <h2>Working people, not an AI company.</h2>
     <p>We're a small team of owner-operators. We've spent years running businesses from the big picture to the day-to-day: sales, marketing, operations, manufacturing, quality control, logistics, trade shows, cash flow and projections, plus the inboxes, paperwork, numbers and follow-ups in between. We built this for our own company first and use it there every day. Now we share what works, free where we can, and hands-on when you want help.</p>
+    <h3 class="subh">How we use AI</h3>
+    <div class="rules">
+      <div class="rule"><h3>People decide.</h3><p>The AI drafts and prepares. A person approves anything that matters, and anything routine runs only under rules you set.</p></div>
+      <div class="rule"><h3>Show the source.</h3><p>Answers point back to the record they came from, so anyone can check.</p></div>
+      <div class="rule"><h3>Keep a record.</h3><p>Every action taken through the system is logged with who, when and why.</p></div>
+    </div>
+    <p class="onemore">Sometimes the best answer is AI. Sometimes it's a better process, a spreadsheet or a simple automation. We start with what works, not with what we'd like to sell.</p>
     <p class="goal">The goal is to leave your team more capable and your business less dependent on any one person, including us.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="eyebrow">Questions</div>
+    <h2>What people ask us.</h2>
+    <div class="faq">
+      <details><summary>Will this replace anyone?</summary><p>It's built to take the busywork, not the people. People still make the decisions and talk to your customers. Most teams put the time back into the work they were hired to do.</p></details>
+      <details><summary>What if the AI gets something wrong?</summary><p>Anything going to a customer or moving money waits for a person to approve it. The one exception is routine answers you've chosen to let it send on its own, and you can turn that off any time. Every action is logged.</p></details>
+      <details><summary>Where does our data live?</summary><p>Your business records stay in your own accounts, and each person sees what their role allows. We connect through each tool's official connections, and you can take our access back at any time.</p></details>
+      <details><summary>Does anyone else see it?</summary><p>The AI and software services you connect handle data under their own terms. Files you attach to our questionnaire are stored encrypted in Trivon's private storage, and only the Trivon team can see them.</p></details>
+      <details><summary>Does the AI learn from our data?</summary><p>That depends on the AI plan you use. We check it with you and choose plans and settings that keep your business data out of training.</p></details>
+      <details><summary>Our people already use their own AI. Is that a problem?</summary><p>It's common, and it's usually where the good ideas are. The risk is company information ending up in personal accounts nobody can see. Everyone can keep the AI they like, as long as it supports connecting to outside tools. We help you agree which tools are fine, connect them to the shared records, and set a short, plain policy.</p></details>
+      <details><summary>Do we have to learn new software?</summary><p>Not much. Your team keeps using email, chat and spreadsheets, and adds one dashboard, and a task tool if you want one. We train everyone when we hand it over.</p></details>
+      <details><summary>What do you need from us?</summary><p>Someone who can set up access to your systems, an hour or two for a first walkthrough, and a person to approve what goes out. Wherever a tool allows it, you give us access through its own sharing settings instead of sharing passwords. You can take it back any time.</p></details>
+      <details><summary>Can we use this without sharing anything sensitive?</summary><p>Yes. Tell us what's off limits, and we'll build around it. We confirm privacy requirements with you before we touch anything personal.</p></details>
+      <details><summary>What happens after we talk?</summary><p>You get a short written proposal: what we'd set up first, the price and the timing. There's no commitment until you agree to it.</p></details>
+    </div>
   </div>
 </section>
 
