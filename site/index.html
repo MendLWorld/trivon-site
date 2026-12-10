@@ -155,6 +155,21 @@ h3.faqh{font-size:24px;margin-top:44px}
 .sendrow{margin-top:20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
 .sendrow small{color:var(--muted);font-size:15px}
 
+/* output, not headcount */
+.outs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.outs .o{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.outs .o b{display:block;font-family:'Libre Baskerville',Georgia,serif;font-size:34px;color:var(--teal)}
+.outs .o span{display:block;margin-top:6px}
+.outs .o a{display:inline-block;margin-top:10px;font-size:14px;color:var(--muted)}
+.example{margin-top:26px;background:var(--soft);border-radius:16px;padding:22px 24px;max-width:860px}
+.oneplace{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.oneplace .c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.oneplace h3{font-size:20px;margin:0}
+.oneplace ul{margin:10px 0 0;padding-left:20px;color:var(--muted)}
+.oneplace li{margin:4px 0}
+.fine{font-size:15px;color:var(--muted);margin-top:18px;max-width:860px}
+@media (max-width:860px){.outs,.oneplace{grid-template-columns:1fr}}
+
 /* free tools */
 .tool{margin-top:30px;display:grid;grid-template-columns:1.2fr 1fr;gap:26px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
 .tool .badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#6E4D16;background:#F6EBD6;border-radius:6px;padding:3px 9px}
@@ -203,6 +218,8 @@ h3.faqh{font-size:24px;margin-top:44px}
 .inds q{display:block;margin:10px 0 0;color:var(--ink);font-style:italic;quotes:"\201C" "\201D"}
 .inds ul{margin:10px 0 0;padding-left:20px;color:var(--muted);font-size:16px}
 .inds li{margin:3px 0}
+.inds a.more{display:inline-block;margin-top:10px;font-weight:700;font-size:16px;text-decoration:none}
+.inds a.more:hover{text-decoration:underline}
 @media (max-width:760px){.inds{grid-template-columns:1fr}}
 
 /* about + contact */
@@ -257,6 +274,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="menu" id="menu">
       <a href="#ideas">What we fix</a>
       <a href="#demos">What you get</a>
+      <a href="#more">Same team, more done</a>
       <a href="#industries">Your kind of business</a>
       <a href="#how">How it works</a>
       <a href="#free">Free tools</a>
@@ -354,20 +372,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
+<section id="more">
+  <div class="wrap">
+    <div class="eyebrow">Same team, more done</div>
+    <h2>Most teams aren't too big. They're behind.</h2>
+    <p class="lede">The point isn't fewer people. It's clearing the backlog, answering faster and getting back to the work that grows the business, with the team you already have.</p>
+    <div class="outs">
+      <div class="o"><b>15%</b><span>more customer issues resolved per hour by support agents with an AI assistant, with the biggest gains for newer staff.</span><a href="https://doi.org/10.1093/qje/qjae044">Brynjolfsson, Li and Raymond, Quarterly Journal of Economics</a></div>
+      <div class="o"><b>25%</b><span>faster work, and 12% more tasks finished, for consultants on the tasks AI handles well. On tasks outside its strengths, accuracy dropped, which is why a person checks the work.</span><a href="https://ssrn.com/abstract=4573321">Dell'Acqua et al., Harvard Business School and BCG</a></div>
+      <div class="o"><b>40%</b><span>less time on professional writing tasks, with quality up 18% as rated by experienced reviewers.</span><a href="https://economics.mit.edu/news/study-finds-chatgpt-boosts-worker-productivity-some-writing-tasks">Noy and Zhang, Science (MIT summary)</a></div>
+    </div>
+    <div class="example">
+      <p style="margin:0"><b>What that can look like.</b> A team with $50,000 a month in payroll that gets even 15% more done has added about $7,500 a month of work, without a new hire. That's the low end of the studies above. Every business and every task is different, and we'll tell you what we see in yours before you commit to anything.</p>
+    </div>
+    <div class="oneplace">
+      <div class="c">
+        <h3>Today: three places to work</h3>
+        <ul>
+          <li>The system of record: accounting, inventory, orders</li>
+          <li>Email and chat, where the requests arrive</li>
+          <li>A task list, if there is one, kept up by hand</li>
+        </ul>
+      </div>
+      <div class="c">
+        <h3>With us: one place to ask</h3>
+        <ul>
+          <li>One chat assistant that reaches your email, your systems and your reports</li>
+          <li>Requests turned into tasks with an owner and a due date</li>
+          <li>People still decide, approve and send</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">Figures are from published research, not promises. Results depend on the work, the people and how well the setup fits.</p>
+  </div>
+</section>
+
 <section id="industries">
   <div class="wrap">
     <div class="eyebrow">Your kind of business</div>
     <h2>Here's where businesses like yours usually start.</h2>
     <div class="inds">
-      <details open><summary>Wholesale and distribution</summary><q>POs come in by email and someone types them in by hand.</q><ul><li>Customer POs read from email and drafted as orders for your approval</li><li>Order status and backorder alerts sent to the right person</li><li>Retailer compliance documents drafted to match each retailer's rules, then checked by a person</li></ul></details>
+      <details open><summary>Wholesale and distribution</summary><q>POs come in by email and someone types them in by hand.</q><ul><li>Customer POs read from email and drafted as orders for your approval</li><li>Order status and backorder alerts sent to the right person</li><li>Retailer compliance documents drafted to match each retailer's rules, then checked by a person</li></ul><a class="more" href="/industries/ecommerce">More info: the full guide &rarr;</a></details>
       <details><summary>Manufacturing and CPG</summary><q>Lots, inventory and paperwork live in five different places.</q><ul><li>Inventory, lots and expiry dates kept in sync across systems</li><li>Pallet labels, packing slips and retailer forms made from one source</li><li>Supplier invoices read and matched to POs</li></ul></details>
       <details><summary>Logistics and freight</summary><q>Half the day is chasing BOLs, PODs and pickup times.</q><ul><li>Shipments, BOLs and appointments tracked in one place</li><li>Carrier emails turned into status updates</li><li>A morning summary of what's late and who owns it</li></ul></details>
-      <details><summary>E-commerce and DTC brands</summary><q>I don't know my real profit per order until the accountant tells me.</q><ul><li>Daily sales from every store and marketplace, with fees, cost and profit per order</li><li>Ad spend against revenue by channel, so you can see where money leaks</li><li>Support emails sorted, with replies drafted in your brand voice</li></ul></details>
+      <details><summary>E-commerce, Amazon and DTC brands</summary><q>I don't know my real profit per order until the accountant tells me.</q><ul><li>Daily sales from every store and marketplace, with fees, cost and profit per order</li><li>Ad spend against revenue by channel, so you can see where money leaks</li><li>Support emails sorted, with replies drafted in your brand voice</li></ul><a class="more" href="/industries/ecommerce">More info: the full guide &rarr;</a></details>
       <details><summary>Real estate and property management</summary><q>Tenant requests, vendors and leases are scattered across inboxes.</q><ul><li>Maintenance requests logged, assigned and tracked</li><li>Lease dates, renewals and rent status at a glance</li><li>Owner reports ready each month</li></ul></details>
       <details><summary>Construction and trades</summary><q>By the time we see job costs, the job is over.</q><ul><li>Job costs and change orders tracked as they happen</li><li>Quotes and proposals drafted from past jobs</li><li>Crew and site updates collected from the field</li></ul></details>
       <details><summary>Accounting and bookkeeping firms</summary><q>Clients send documents everywhere except where we need them.</q><ul><li>Client documents collected, named and filed</li><li>Month-end checklists that track themselves</li><li>Client follow-ups drafted and ready to send</li></ul></details>
       <details><summary>Law firms and professional services</summary><q>Intake, deadlines and billing all depend on someone remembering.</q><ul><li>New inquiries captured and routed quickly</li><li>Deadlines and matter status in one view</li><li>Letters and emails drafted from your templates</li><li>We confirm confidentiality requirements with you before we touch any client files</li></ul></details>
       <details><summary>Medical, dental and clinic offices</summary><q>The front desk is buried in calls, forms and follow-ups.</q><ul><li>Appointment reminders and intake paperwork tracked so nothing slips</li><li>Billing and insurance follow-ups tracked until they're closed</li><li>Office admin only. We confirm privacy requirements with you before we touch any patient information.</li></ul></details>
+      <details><summary>Nursing homes and senior care</summary><q>One call-off at 5 a.m. and the whole day is rebuilt by phone.</q><ul><li>One morning view of open shifts, coverage, census and agency hours across every building</li><li>Each call-off checked against staffing rules, with a list of who can cover; the director of nursing picks</li><li>Staffing hours checked against the schedule weeks before the quarterly report is due</li><li>Office and operations only. Resident information stays in covered services, reviewed with your counsel first.</li></ul><a class="more" href="/industries/nursing-homes">More info: the full guide &rarr;</a></details>
       <details><summary>Nonprofits and schools</summary><q>We're stretched thin, and every funder report starts from scratch.</q><ul><li>Grant deadlines and reporting requirements tracked in one place</li><li>Donor, member and family emails sorted, with thank-yous and replies drafted</li><li>Program numbers pulled together for board and funder reports</li></ul></details>
       <details><summary>Agencies and service businesses</summary><q>Everyone has their own AI, and every client deliverable looks different.</q><ul><li>One shared AI setup with your procedures and style sheet built in</li><li>Client reports drafted for your review</li><li>Proposals and follow-ups drafted the same day</li></ul></details>
     </div>
