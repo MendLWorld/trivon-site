@@ -167,6 +167,7 @@ h3.faqh{font-size:24px;margin-top:44px}
 .sheetmock th{background:var(--soft);text-align:left;padding:7px 8px;font-size:12px;color:var(--muted)}
 .sheetmock td{padding:7px 8px;border-top:1px solid var(--line)}
 .sheetmock td.due{color:#A33A2B;font-weight:700}
+.tool+.tool{margin-top:20px}
 @media (max-width:860px){.tool{grid-template-columns:1fr}}
 
 /* how */
@@ -422,6 +423,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="eyebrow">Free tools and notes</div>
     <h2>Doing it yourself? Good. Start here.</h2>
     <p class="lede">Plenty of teams can set this up on their own. Every week or two we share a tool from our own work, with a short note on how we use it. Take what's useful. If you'd rather have a hand, <a href="/intake">tell us what you need</a>.</p>
+    <div class="tool">
+      <div>
+        <span class="badge">Tool #2 &middot; New</span>
+        <h3>Real profit per customer</h3>
+        <p>One line per customer per month: what you invoiced, then everything that came off it, from deductions and ad spend to freight and fees. A ready-made prompt ranks your customers by real profit per unit and drafts notes for the deductions worth disputing. You check them and send.</p>
+        <div class="links">
+          <a class="btn" href="/tools/real-profit-per-customer">Read the note</a>
+          <a class="btn ghost" href="/tools/real-profit-per-customer.xlsx" download>Download the sheet</a>
+        </div>
+        <p class="warn">No sign-up needed. Please leave out anything sensitive, like bank details or ID numbers, before you share a sheet with an AI.</p>
+      </div>
+      <div class="sheetmock" aria-hidden="true">
+        <table>
+          <tr><th>Customer</th><th>Kept per $1</th><th>Profit / unit</th></tr>
+          <tr><td>Northfield Grocers</td><td>71&cent;</td><td>$1.16</td></tr>
+          <tr><td>PetLane Online</td><td>77&cent;</td><td>$2.98</td></tr>
+          <tr><td>Your own store</td><td>66&cent;</td><td>$4.89</td></tr>
+          <tr><td>Coastal Outlet</td><td>84&cent;</td><td class="due">$0.52</td></tr>
+        </table>
+      </div>
+    </div>
     <div class="tool">
       <div>
         <span class="badge">Tool #1</span>
